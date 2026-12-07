@@ -1,0 +1,1658 @@
+{
+  "methodology": {
+    "sasa_method": "Vectorized 160-point Fibonacci-sphere Shrake-Rupley (probe_radius=1.40 A, Bondi vdW radii)",
+    "bsa_definition": "bsa_total_A2 = 0.5 * (delta_sasa_ligand + delta_sasa_protein); pct_lig_buried = 100 * delta_sasa_ligand / sasa_lig_free",
+    "atom_filters": "Model 1 only; H/D excluded; occupancy <= 0 excluded; altloc collapsed (highest occupancy, tie-break '.'/'?' then 'A')",
+    "reca1_alignment_ca_count": 184,
+    "reca1_alignment_ca_range": "530-724",
+    "reca1_alignment_ca_residues": [
+      530,
+      531,
+      532,
+      533,
+      534,
+      535,
+      536,
+      537,
+      538,
+      539,
+      540,
+      541,
+      542,
+      543,
+      544,
+      545,
+      546,
+      547,
+      548,
+      549,
+      550,
+      551,
+      552,
+      553,
+      554,
+      555,
+      556,
+      557,
+      558,
+      559,
+      560,
+      561,
+      562,
+      563,
+      564,
+      565,
+      566,
+      567,
+      568,
+      569,
+      570,
+      571,
+      572,
+      573,
+      578,
+      579,
+      580,
+      581,
+      582,
+      583,
+      584,
+      585,
+      586,
+      587,
+      588,
+      589,
+      590,
+      591,
+      592,
+      593,
+      594,
+      595,
+      596,
+      597,
+      598,
+      599,
+      600,
+      601,
+      602,
+      603,
+      604,
+      605,
+      606,
+      607,
+      608,
+      609,
+      610,
+      611,
+      612,
+      613,
+      614,
+      615,
+      616,
+      617,
+      618,
+      619,
+      620,
+      621,
+      622,
+      623,
+      624,
+      625,
+      626,
+      627,
+      628,
+      629,
+      630,
+      631,
+      632,
+      633,
+      634,
+      635,
+      636,
+      637,
+      638,
+      639,
+      640,
+      641,
+      642,
+      643,
+      644,
+      645,
+      646,
+      647,
+      648,
+      649,
+      650,
+      651,
+      652,
+      653,
+      654,
+      655,
+      656,
+      657,
+      658,
+      659,
+      660,
+      661,
+      662,
+      663,
+      664,
+      665,
+      666,
+      667,
+      668,
+      669,
+      670,
+      671,
+      672,
+      680,
+      681,
+      682,
+      683,
+      684,
+      685,
+      686,
+      687,
+      688,
+      689,
+      690,
+      691,
+      692,
+      693,
+      694,
+      695,
+      696,
+      697,
+      698,
+      699,
+      700,
+      701,
+      702,
+      703,
+      704,
+      705,
+      706,
+      707,
+      708,
+      709,
+      710,
+      711,
+      712,
+      713,
+      714,
+      715,
+      716,
+      717,
+      718,
+      719,
+      720,
+      721,
+      722,
+      723,
+      724
+    ],
+    "reca2_rigid_body_ca_count": 131,
+    "reca2_rigid_body_ca_range": "749-899",
+    "reca2_plus_zn_ca_count": 160,
+    "reference_active_state": "9S19 chain A (AGS + paired ssDNA chain C, min prot-DNA dist 2.52 A)",
+    "reference_apo_state": "9S1A chain A"
+  },
+  "structures_metadata": {
+    "13DY": {
+      "title": "Werner Helicase bound to VVD-214 and ADP",
+      "resolution_A": 2.19,
+      "release_date": "2026-12-02",
+      "deposit_date": "2026-05-01",
+      "primary_chain": "AAA",
+      "all_prot_chains": [
+        "AAA"
+      ],
+      "uniprot_spans": [
+        {
+          "chain": "AAA",
+          "acc": "Q14191",
+          "beg": "517",
+          "end": "949"
+        }
+      ],
+      "parse_stats": {
+        "total_rows": 3478,
+        "skipped_model": 0,
+        "skipped_hd": 0,
+        "skipped_occ0": 0,
+        "altloc_collapsed": 22
+      },
+      "dif_tags_count": 1,
+      "dif_non_tag": [],
+      "modeled_mismatches_vs_Q14191": [],
+      "native_lig_to_nuc_min_A": 10.18,
+      "native_lig_to_nuc_centroid_A": 17.5,
+      "bsa_with_nuc_diff_A2": 0.0,
+      "nonbonded_clashes_lt2A": 0,
+      "clash_details": [],
+      "reca2_internal_rmsd_vs_9S19_A": 1.554,
+      "reca2_plus_zn_rot_vs_9S19_deg": 15.64,
+      "citation_authors_first5": [
+        "Sosa-Alvarado, B.A.",
+        "Bai, Y."
+      ],
+      "citation_pmid": "?",
+      "citation_doi": "?"
+    },
+    "13EC": {
+      "title": "Werner Helicase bound to M0339",
+      "resolution_A": 1.9,
+      "release_date": "2026-12-02",
+      "deposit_date": "2026-05-01",
+      "primary_chain": "AAA",
+      "all_prot_chains": [
+        "AAA"
+      ],
+      "uniprot_spans": [
+        {
+          "chain": "AAA",
+          "acc": "Q14191",
+          "beg": "517",
+          "end": "949"
+        }
+      ],
+      "parse_stats": {
+        "total_rows": 3557,
+        "skipped_model": 0,
+        "skipped_hd": 0,
+        "skipped_occ0": 0,
+        "altloc_collapsed": 23
+      },
+      "dif_tags_count": 1,
+      "dif_non_tag": [],
+      "modeled_mismatches_vs_Q14191": [],
+      "native_lig_to_nuc_min_A": "",
+      "native_lig_to_nuc_centroid_A": "",
+      "bsa_with_nuc_diff_A2": 0.0,
+      "nonbonded_clashes_lt2A": 0,
+      "clash_details": [],
+      "reca2_internal_rmsd_vs_9S19_A": 1.578,
+      "reca2_plus_zn_rot_vs_9S19_deg": 14.6,
+      "citation_authors_first5": [
+        "Sosa-Alvarado, B.A.",
+        "Bai, Y."
+      ],
+      "citation_pmid": "?",
+      "citation_doi": "?"
+    },
+    "12KD": {
+      "title": "Werner helicase bound to Frag-1",
+      "resolution_A": 3.22,
+      "release_date": "2026-12-02",
+      "deposit_date": "2026-04-09",
+      "primary_chain": "A",
+      "all_prot_chains": [
+        "A"
+      ],
+      "uniprot_spans": [
+        {
+          "chain": "A",
+          "acc": "Q14191",
+          "beg": "529",
+          "end": "949"
+        }
+      ],
+      "parse_stats": {
+        "total_rows": 3359,
+        "skipped_model": 0,
+        "skipped_hd": 0,
+        "skipped_occ0": 0,
+        "altloc_collapsed": 0
+      },
+      "dif_tags_count": 1,
+      "dif_non_tag": [],
+      "modeled_mismatches_vs_Q14191": [],
+      "native_lig_to_nuc_min_A": "",
+      "native_lig_to_nuc_centroid_A": "",
+      "bsa_with_nuc_diff_A2": 0.0,
+      "nonbonded_clashes_lt2A": 0,
+      "clash_details": [],
+      "reca2_internal_rmsd_vs_9S19_A": 1.558,
+      "reca2_plus_zn_rot_vs_9S19_deg": 13.7,
+      "citation_authors_first5": [
+        "Sosa-Alvarado, B.A.",
+        "Bai, Y."
+      ],
+      "citation_pmid": "?",
+      "citation_doi": "?"
+    },
+    "11KN": {
+      "title": "Structure of WRN bound to MOMA-021, a novel, covalent and potent helicase inhibitor",
+      "resolution_A": 2.85,
+      "release_date": "2026-12-02",
+      "deposit_date": "2026-03-02",
+      "primary_chain": "A",
+      "all_prot_chains": [
+        "A"
+      ],
+      "uniprot_spans": [
+        {
+          "chain": "A",
+          "acc": "Q14191",
+          "beg": "526",
+          "end": "946"
+        }
+      ],
+      "parse_stats": {
+        "total_rows": 3447,
+        "skipped_model": 0,
+        "skipped_hd": 0,
+        "skipped_occ0": 0,
+        "altloc_collapsed": 9
+      },
+      "dif_tags_count": 0,
+      "dif_non_tag": [],
+      "modeled_mismatches_vs_Q14191": [],
+      "native_lig_to_nuc_min_A": "",
+      "native_lig_to_nuc_centroid_A": "",
+      "bsa_with_nuc_diff_A2": 0.0,
+      "nonbonded_clashes_lt2A": 0,
+      "clash_details": [],
+      "reca2_internal_rmsd_vs_9S19_A": 0.746,
+      "reca2_plus_zn_rot_vs_9S19_deg": 144.64,
+      "citation_authors_first5": [
+        "Sosa-Alvarado, B.A."
+      ],
+      "citation_pmid": "?",
+      "citation_doi": "?"
+    },
+    "9S1B": {
+      "title": "WRN helicase in complex with covalent inhibitor GSK_WRN3",
+      "resolution_A": 2.22,
+      "release_date": "2026-05-27",
+      "deposit_date": "2025-07-18",
+      "primary_chain": "A",
+      "all_prot_chains": [
+        "A"
+      ],
+      "uniprot_spans": [
+        {
+          "chain": "A",
+          "acc": "Q14191",
+          "beg": "517",
+          "end": "943"
+        }
+      ],
+      "parse_stats": {
+        "total_rows": 3423,
+        "skipped_model": 0,
+        "skipped_hd": 0,
+        "skipped_occ0": 0,
+        "altloc_collapsed": 25
+      },
+      "dif_tags_count": 16,
+      "dif_non_tag": [],
+      "modeled_mismatches_vs_Q14191": [],
+      "native_lig_to_nuc_min_A": "",
+      "native_lig_to_nuc_centroid_A": "",
+      "bsa_with_nuc_diff_A2": 0.0,
+      "nonbonded_clashes_lt2A": 0,
+      "clash_details": [],
+      "reca2_internal_rmsd_vs_9S19_A": 1.368,
+      "reca2_plus_zn_rot_vs_9S19_deg": 145.35,
+      "citation_authors_first5": [
+        "Fletcher, C.T.",
+        "Mornement, A.A.",
+        "Barrett, C.",
+        "Canning, P.",
+        "Rucktooa, P."
+      ],
+      "citation_pmid": "41606312",
+      "citation_doi": "10.1038/s42003-026-09584-0"
+    },
+    "9S18": {
+      "title": "WRN helicase in complex with HRO761",
+      "resolution_A": 2.0,
+      "release_date": "2026-05-27",
+      "deposit_date": "2025-07-18",
+      "primary_chain": "A",
+      "all_prot_chains": [
+        "A"
+      ],
+      "uniprot_spans": [
+        {
+          "chain": "A",
+          "acc": "Q14191",
+          "beg": "517",
+          "end": "943"
+        }
+      ],
+      "parse_stats": {
+        "total_rows": 3754,
+        "skipped_model": 0,
+        "skipped_hd": 0,
+        "skipped_occ0": 0,
+        "altloc_collapsed": 97
+      },
+      "dif_tags_count": 16,
+      "dif_non_tag": [],
+      "modeled_mismatches_vs_Q14191": [],
+      "native_lig_to_nuc_min_A": "",
+      "native_lig_to_nuc_centroid_A": "",
+      "bsa_with_nuc_diff_A2": 0.0,
+      "nonbonded_clashes_lt2A": 0,
+      "clash_details": [],
+      "reca2_internal_rmsd_vs_9S19_A": 0.77,
+      "reca2_plus_zn_rot_vs_9S19_deg": 143.54,
+      "citation_authors_first5": [
+        "Fletcher, C.T.",
+        "Mornement, A.A.",
+        "Barrett, C.",
+        "Canning, P.",
+        "Rucktooa, P."
+      ],
+      "citation_pmid": "41606312",
+      "citation_doi": "10.1038/s42003-026-09584-0"
+    },
+    "9S17": {
+      "title": "WRN helicase in complex with molecule 81",
+      "resolution_A": 1.91,
+      "release_date": "2026-05-27",
+      "deposit_date": "2025-07-18",
+      "primary_chain": "A",
+      "all_prot_chains": [
+        "A",
+        "B"
+      ],
+      "uniprot_spans": [
+        {
+          "chain": "A",
+          "acc": "Q14191",
+          "beg": "517",
+          "end": "941"
+        },
+        {
+          "chain": "B",
+          "acc": "Q14191",
+          "beg": "517",
+          "end": "941"
+        }
+      ],
+      "parse_stats": {
+        "total_rows": 6882,
+        "skipped_model": 0,
+        "skipped_hd": 0,
+        "skipped_occ0": 0,
+        "altloc_collapsed": 106
+      },
+      "dif_tags_count": 4,
+      "dif_non_tag": [],
+      "modeled_mismatches_vs_Q14191": [],
+      "native_lig_to_nuc_min_A": "",
+      "native_lig_to_nuc_centroid_A": "",
+      "bsa_with_nuc_diff_A2": 0.0,
+      "nonbonded_clashes_lt2A": 0,
+      "clash_details": [],
+      "reca2_internal_rmsd_vs_9S19_A": 1.17,
+      "reca2_plus_zn_rot_vs_9S19_deg": 26.41,
+      "citation_authors_first5": [
+        "Fletcher, C.T.",
+        "Mornement, A.A.",
+        "Barrett, C.",
+        "Canning, P.",
+        "Rucktooa, P."
+      ],
+      "citation_pmid": "41606312",
+      "citation_doi": "10.1038/s42003-026-09584-0"
+    },
+    "9S1A": {
+      "title": "WRN helicase in the absence of nucleotide or DNA",
+      "resolution_A": 1.96,
+      "release_date": "2026-05-27",
+      "deposit_date": "2025-07-18",
+      "primary_chain": "A",
+      "all_prot_chains": [
+        "A",
+        "B"
+      ],
+      "uniprot_spans": [
+        {
+          "chain": "A",
+          "acc": "Q14191",
+          "beg": "517",
+          "end": "941"
+        },
+        {
+          "chain": "B",
+          "acc": "Q14191",
+          "beg": "517",
+          "end": "941"
+        }
+      ],
+      "parse_stats": {
+        "total_rows": 6805,
+        "skipped_model": 0,
+        "skipped_hd": 0,
+        "skipped_occ0": 0,
+        "altloc_collapsed": 117
+      },
+      "dif_tags_count": 4,
+      "dif_non_tag": [],
+      "modeled_mismatches_vs_Q14191": [],
+      "native_lig_to_nuc_min_A": "",
+      "native_lig_to_nuc_centroid_A": "",
+      "bsa_with_nuc_diff_A2": 0.0,
+      "nonbonded_clashes_lt2A": 0,
+      "clash_details": [],
+      "reca2_internal_rmsd_vs_9S19_A": 1.126,
+      "reca2_plus_zn_rot_vs_9S19_deg": 23.29,
+      "citation_authors_first5": [
+        "Fletcher, C.T.",
+        "Mornement, A.A.",
+        "Barrett, C.",
+        "Canning, P.",
+        "Rucktooa, P."
+      ],
+      "citation_pmid": "41606312",
+      "citation_doi": "10.1038/s42003-026-09584-0"
+    },
+    "9S19": {
+      "title": "WRN helicase in complex with ATPgS and ssDNA",
+      "resolution_A": 2.3,
+      "release_date": "2026-05-27",
+      "deposit_date": "2025-07-18",
+      "primary_chain": "A",
+      "all_prot_chains": [
+        "A",
+        "B"
+      ],
+      "uniprot_spans": [
+        {
+          "chain": "A",
+          "acc": "Q14191",
+          "beg": "517",
+          "end": "941"
+        },
+        {
+          "chain": "B",
+          "acc": "Q14191",
+          "beg": "517",
+          "end": "941"
+        },
+        {
+          "chain": "C",
+          "acc": "9S19",
+          "beg": "2005",
+          "end": "2019"
+        },
+        {
+          "chain": "D",
+          "acc": "9S19",
+          "beg": "2001",
+          "end": "2015"
+        }
+      ],
+      "parse_stats": {
+        "total_rows": 7010,
+        "skipped_model": 0,
+        "skipped_hd": 0,
+        "skipped_occ0": 0,
+        "altloc_collapsed": 14
+      },
+      "dif_tags_count": 4,
+      "dif_non_tag": [],
+      "modeled_mismatches_vs_Q14191": [],
+      "native_lig_to_nuc_min_A": "",
+      "native_lig_to_nuc_centroid_A": "",
+      "bsa_with_nuc_diff_A2": 0.0,
+      "nonbonded_clashes_lt2A": 0,
+      "clash_details": [],
+      "reca2_internal_rmsd_vs_9S19_A": 0.0,
+      "reca2_plus_zn_rot_vs_9S19_deg": 0.0,
+      "citation_authors_first5": [
+        "Fletcher, C.T.",
+        "Mornement, A.A.",
+        "Barrett, C.",
+        "Canning, P.",
+        "Rucktooa, P."
+      ],
+      "citation_pmid": "41606312",
+      "citation_doi": "10.1038/s42003-026-09584-0"
+    },
+    "10AK": {
+      "title": "Crystal Structure of Human WRN helicase with compound 4",
+      "resolution_A": 1.37,
+      "release_date": "2026-05-13",
+      "deposit_date": "2026-01-08",
+      "primary_chain": "A",
+      "all_prot_chains": [
+        "A"
+      ],
+      "uniprot_spans": [
+        {
+          "chain": "A",
+          "acc": "Q14191",
+          "beg": "516",
+          "end": "946"
+        }
+      ],
+      "parse_stats": {
+        "total_rows": 3977,
+        "skipped_model": 0,
+        "skipped_hd": 0,
+        "skipped_occ0": 47,
+        "altloc_collapsed": 92
+      },
+      "dif_tags_count": 0,
+      "dif_non_tag": [],
+      "modeled_mismatches_vs_Q14191": [],
+      "native_lig_to_nuc_min_A": "",
+      "native_lig_to_nuc_centroid_A": "",
+      "bsa_with_nuc_diff_A2": 0.0,
+      "nonbonded_clashes_lt2A": 0,
+      "clash_details": [],
+      "reca2_internal_rmsd_vs_9S19_A": 0.796,
+      "reca2_plus_zn_rot_vs_9S19_deg": 141.91,
+      "citation_authors_first5": [
+        "Caravella, J.A.",
+        "Toms, A.V.",
+        "Sitnikov, N.",
+        "Bartels, F.",
+        "Svensson, R."
+      ],
+      "citation_pmid": "42054607",
+      "citation_doi": "10.1021/acs.jmedchem.6c00328"
+    },
+    "10AJ": {
+      "title": "Crystal Structure of Human WRN helicase with compound 1",
+      "resolution_A": 2.42,
+      "release_date": "2026-05-13",
+      "deposit_date": "2026-01-08",
+      "primary_chain": "A",
+      "all_prot_chains": [
+        "A"
+      ],
+      "uniprot_spans": [
+        {
+          "chain": "A",
+          "acc": "Q14191",
+          "beg": "518",
+          "end": "946"
+        }
+      ],
+      "parse_stats": {
+        "total_rows": 3424,
+        "skipped_model": 0,
+        "skipped_hd": 0,
+        "skipped_occ0": 85,
+        "altloc_collapsed": 7
+      },
+      "dif_tags_count": 0,
+      "dif_non_tag": [],
+      "modeled_mismatches_vs_Q14191": [],
+      "native_lig_to_nuc_min_A": "",
+      "native_lig_to_nuc_centroid_A": "",
+      "bsa_with_nuc_diff_A2": 0.0,
+      "nonbonded_clashes_lt2A": 0,
+      "clash_details": [],
+      "reca2_internal_rmsd_vs_9S19_A": 0.8,
+      "reca2_plus_zn_rot_vs_9S19_deg": 142.57,
+      "citation_authors_first5": [
+        "Caravella, J.A.",
+        "Toms, A.V.",
+        "Sitnikov, N.",
+        "Bartels, F.",
+        "Svensson, R."
+      ],
+      "citation_pmid": "42054607",
+      "citation_doi": "10.1021/acs.jmedchem.6c00328"
+    },
+    "10AP": {
+      "title": "Crystal Structure of Human WRN helicase with compound 26",
+      "resolution_A": 2.58,
+      "release_date": "2026-05-13",
+      "deposit_date": "2026-01-08",
+      "primary_chain": "A",
+      "all_prot_chains": [
+        "A"
+      ],
+      "uniprot_spans": [
+        {
+          "chain": "A",
+          "acc": "Q14191",
+          "beg": "500",
+          "end": "946"
+        }
+      ],
+      "parse_stats": {
+        "total_rows": 3494,
+        "skipped_model": 0,
+        "skipped_hd": 0,
+        "skipped_occ0": 0,
+        "altloc_collapsed": 10
+      },
+      "dif_tags_count": 0,
+      "dif_non_tag": [],
+      "modeled_mismatches_vs_Q14191": [],
+      "native_lig_to_nuc_min_A": 13.48,
+      "native_lig_to_nuc_centroid_A": 18.56,
+      "bsa_with_nuc_diff_A2": 0.0,
+      "nonbonded_clashes_lt2A": 0,
+      "clash_details": [],
+      "reca2_internal_rmsd_vs_9S19_A": 0.933,
+      "reca2_plus_zn_rot_vs_9S19_deg": 147.19,
+      "citation_authors_first5": [
+        "Caravella, J.A.",
+        "Toms, A.V.",
+        "Sitnikov, N.",
+        "Bartels, F.",
+        "Svensson, R."
+      ],
+      "citation_pmid": "42054607",
+      "citation_doi": "10.1021/acs.jmedchem.6c00328"
+    },
+    "9QBU": {
+      "title": "Crystal structure of WRN in complex with (S)-27 (GSK5819992)",
+      "resolution_A": 2.1,
+      "release_date": "2026-03-11",
+      "deposit_date": "2025-03-03",
+      "primary_chain": "A",
+      "all_prot_chains": [
+        "A",
+        "B"
+      ],
+      "uniprot_spans": [
+        {
+          "chain": "A",
+          "acc": "Q14191",
+          "beg": "500",
+          "end": "942"
+        },
+        {
+          "chain": "B",
+          "acc": "Q14191",
+          "beg": "500",
+          "end": "942"
+        }
+      ],
+      "parse_stats": {
+        "total_rows": 7063,
+        "skipped_model": 0,
+        "skipped_hd": 0,
+        "skipped_occ0": 0,
+        "altloc_collapsed": 15
+      },
+      "dif_tags_count": 0,
+      "dif_non_tag": [],
+      "modeled_mismatches_vs_Q14191": [],
+      "native_lig_to_nuc_min_A": "",
+      "native_lig_to_nuc_centroid_A": "",
+      "bsa_with_nuc_diff_A2": 0.0,
+      "nonbonded_clashes_lt2A": 0,
+      "clash_details": [],
+      "reca2_internal_rmsd_vs_9S19_A": 0.826,
+      "reca2_plus_zn_rot_vs_9S19_deg": 148.1,
+      "citation_authors_first5": [
+        "Chaikuad, A.",
+        "Chung, C.-W."
+      ],
+      "citation_pmid": "?",
+      "citation_doi": "?"
+    },
+    "9QBV": {
+      "title": "Crystal structure of WRN in complex with (R)-11 (GSK4766470)",
+      "resolution_A": 2.15,
+      "release_date": "2026-03-11",
+      "deposit_date": "2025-03-03",
+      "primary_chain": "A",
+      "all_prot_chains": [
+        "A"
+      ],
+      "uniprot_spans": [
+        {
+          "chain": "A",
+          "acc": "Q14191",
+          "beg": "500",
+          "end": "942"
+        }
+      ],
+      "parse_stats": {
+        "total_rows": 3482,
+        "skipped_model": 0,
+        "skipped_hd": 0,
+        "skipped_occ0": 0,
+        "altloc_collapsed": 8
+      },
+      "dif_tags_count": 0,
+      "dif_non_tag": [],
+      "modeled_mismatches_vs_Q14191": [],
+      "native_lig_to_nuc_min_A": "",
+      "native_lig_to_nuc_centroid_A": "",
+      "bsa_with_nuc_diff_A2": 0.0,
+      "nonbonded_clashes_lt2A": 0,
+      "clash_details": [],
+      "reca2_internal_rmsd_vs_9S19_A": 0.798,
+      "reca2_plus_zn_rot_vs_9S19_deg": 142.86,
+      "citation_authors_first5": [
+        "Chaikuad, A.",
+        "Concha, N.",
+        "Chung, C.-W."
+      ],
+      "citation_pmid": "?",
+      "citation_doi": "?"
+    }
+  },
+  "sasa_960pt_convergence_audit": {
+    "10AK": {
+      "sasa_lig_free_160": 617.57,
+      "sasa_lig_free_960": 618.52,
+      "delta_free_A2": 0.95,
+      "bsa_total_160": 457.19,
+      "bsa_total_960": 460.23,
+      "delta_bsa_A2": 3.04,
+      "pct_buried_160": 92.07,
+      "pct_buried_960": 91.58,
+      "delta_pct_buried_pp": -0.49,
+      "cys727_apo_160": 39.1,
+      "cys727_apo_960": 38.16,
+      "delta_cys727_apo_A2": -0.94
+    },
+    "13DY": {
+      "sasa_lig_free_160": 648.72,
+      "sasa_lig_free_960": 649.12,
+      "delta_free_A2": 0.4,
+      "bsa_total_160": 448.09,
+      "bsa_total_960": 449.74,
+      "delta_bsa_A2": 1.65,
+      "pct_buried_160": 84.6,
+      "pct_buried_960": 84.62,
+      "delta_pct_buried_pp": 0.02,
+      "cys727_apo_160": 40.07,
+      "cys727_apo_960": 40.26,
+      "delta_cys727_apo_A2": 0.19
+    },
+    "9S18": {
+      "sasa_lig_free_160": 922.53,
+      "sasa_lig_free_960": 927.6,
+      "delta_free_A2": 5.07,
+      "bsa_total_160": 707.68,
+      "bsa_total_960": 709.87,
+      "delta_bsa_A2": 2.19,
+      "pct_buried_160": 89.36,
+      "pct_buried_960": 89.83,
+      "delta_pct_buried_pp": 0.47,
+      "cys727_apo_160": 68.7,
+      "cys727_apo_960": 71.48,
+      "delta_cys727_apo_A2": 2.78
+    },
+    "11KN": {
+      "sasa_lig_free_160": 749.73,
+      "sasa_lig_free_960": 748.23,
+      "delta_free_A2": -1.5,
+      "bsa_total_160": 569.32,
+      "bsa_total_960": 570.13,
+      "delta_bsa_A2": 0.81,
+      "pct_buried_160": 95.75,
+      "pct_buried_960": 95.73,
+      "delta_pct_buried_pp": -0.02,
+      "cys727_apo_160": 60.38,
+      "cys727_apo_960": 61.85,
+      "delta_cys727_apo_A2": 1.47
+    },
+    "10AP": {
+      "sasa_lig_free_160": 752.19,
+      "sasa_lig_free_960": 756.44,
+      "delta_free_A2": 4.25,
+      "bsa_total_160": 544.85,
+      "bsa_total_960": 546.21,
+      "delta_bsa_A2": 1.36,
+      "pct_buried_160": 85.57,
+      "pct_buried_960": 85.92,
+      "delta_pct_buried_pp": 0.35,
+      "cys727_apo_160": 62.36,
+      "cys727_apo_960": 63.16,
+      "delta_cys727_apo_A2": 0.8
+    },
+    "9QBU": {
+      "sasa_lig_free_160": 659.64,
+      "sasa_lig_free_960": 662.47,
+      "delta_free_A2": 2.83,
+      "bsa_total_160": 479.81,
+      "bsa_total_960": 481.19,
+      "delta_bsa_A2": 1.38,
+      "pct_buried_160": 88.62,
+      "pct_buried_960": 88.53,
+      "delta_pct_buried_pp": -0.09,
+      "cys727_apo_160": 44.06,
+      "cys727_apo_960": 43.32,
+      "delta_cys727_apo_A2": -0.74
+    }
+  },
+  "altloc_10AK_sensitivity_audit": {
+    "altloc_A_bsa_A2": 457.19,
+    "altloc_B_bsa_A2": 463.57,
+    "altloc_A_pct_buried": 92.07,
+    "altloc_B_pct_buried": 92.18,
+    "altloc_A_cys727_sg_min_A": 1.775,
+    "altloc_B_cys727_sg_min_A": 1.79,
+    "altloc_A_clashes_lt2A": 0,
+    "altloc_B_clashes_lt2A": 0
+  },
+  "asu_multicopy_symmetry_audit": {
+    "9S17": {
+      "chains": [
+        "A",
+        "B"
+      ],
+      "common_ca_count": 399,
+      "chainA_vs_chainB_ca_rmsd_A": 2.165,
+      "chainA_reca2_rot_vs_9S19_deg": 26.7,
+      "chainB_reca2_rot_vs_9S19_deg": 12.6,
+      "chainA_cys727_apo_sasa_A2": 58.31,
+      "chainB_cys727_apo_sasa_A2": 81.27,
+      "chainA_bsa_total_A2": 395.93,
+      "chainB_bsa_total_A2": 404.55,
+      "chainA_pct_buried": 83.02,
+      "chainB_pct_buried": 86.4,
+      "chainA_covale_bond_A": 1.824,
+      "chainB_covale_bond_A": 1.826
+    },
+    "9S1A": {
+      "chains": [
+        "A",
+        "B"
+      ],
+      "common_ca_count": 378,
+      "chainA_vs_chainB_ca_rmsd_A": 2.355,
+      "chainA_reca2_rot_vs_9S19_deg": 22.77,
+      "chainB_reca2_rot_vs_9S19_deg": 26.6,
+      "chainA_cys727_apo_sasa_A2": 82.83,
+      "chainB_cys727_apo_sasa_A2": 45.64,
+      "chainA_bsa_total_A2": "",
+      "chainB_bsa_total_A2": "",
+      "chainA_pct_buried": "",
+      "chainB_pct_buried": "",
+      "chainA_covale_bond_A": "",
+      "chainB_covale_bond_A": ""
+    },
+    "9S19": {
+      "chains": [
+        "A",
+        "B"
+      ],
+      "common_ca_count": 394,
+      "chainA_vs_chainB_ca_rmsd_A": 0.383,
+      "chainA_reca2_rot_vs_9S19_deg": 0.0,
+      "chainB_reca2_rot_vs_9S19_deg": 2.21,
+      "chainA_cys727_apo_sasa_A2": 60.55,
+      "chainB_cys727_apo_sasa_A2": 52.01,
+      "chainA_bsa_total_A2": "",
+      "chainB_bsa_total_A2": "",
+      "chainA_pct_buried": "",
+      "chainB_pct_buried": "",
+      "chainA_covale_bond_A": "",
+      "chainB_covale_bond_A": ""
+    },
+    "9QBU": {
+      "chains": [
+        "A",
+        "B"
+      ],
+      "common_ca_count": 425,
+      "chainA_vs_chainB_ca_rmsd_A": 1.419,
+      "chainA_reca2_rot_vs_9S19_deg": 147.73,
+      "chainB_reca2_rot_vs_9S19_deg": 139.42,
+      "chainA_cys727_apo_sasa_A2": 44.06,
+      "chainB_cys727_apo_sasa_A2": 59.28,
+      "chainA_bsa_total_A2": 479.81,
+      "chainB_bsa_total_A2": 476.84,
+      "chainA_pct_buried": 88.62,
+      "chainB_pct_buried": 87.17,
+      "chainA_covale_bond_A": 1.798,
+      "chainB_covale_bond_A": 1.785
+    }
+  },
+  "pocket_jaccard_matrix": {
+    "13DY": {
+      "13DY": 1.0,
+      "13EC": 0.85,
+      "12KD": 0.667,
+      "11KN": 0.278,
+      "9S1B": 0.258,
+      "9S18": 0.128,
+      "9S17": 0.727,
+      "10AK": 0.267,
+      "10AJ": 0.129,
+      "10AP": 0.25,
+      "9QBU": 0.233,
+      "9QBV": 0.2
+    },
+    "13EC": {
+      "13DY": 0.85,
+      "13EC": 1.0,
+      "12KD": 0.684,
+      "11KN": 0.229,
+      "9S1B": 0.2,
+      "9S18": 0.108,
+      "9S17": 0.667,
+      "10AK": 0.207,
+      "10AJ": 0.103,
+      "10AP": 0.233,
+      "9QBU": 0.172,
+      "9QBV": 0.138
+    },
+    "12KD": {
+      "13DY": 0.667,
+      "13EC": 0.684,
+      "12KD": 1.0,
+      "11KN": 0.139,
+      "9S1B": 0.133,
+      "9S18": 0.083,
+      "9S17": 0.833,
+      "10AK": 0.138,
+      "10AJ": 0.111,
+      "10AP": 0.129,
+      "9QBU": 0.103,
+      "9QBV": 0.069
+    },
+    "11KN": {
+      "13DY": 0.278,
+      "13EC": 0.229,
+      "12KD": 0.139,
+      "11KN": 1.0,
+      "9S1B": 0.607,
+      "9S18": 0.515,
+      "9S17": 0.222,
+      "10AK": 0.63,
+      "10AJ": 0.577,
+      "10AP": 0.643,
+      "9QBU": 0.654,
+      "9QBV": 0.615
+    },
+    "9S1B": {
+      "13DY": 0.258,
+      "13EC": 0.2,
+      "12KD": 0.133,
+      "11KN": 0.607,
+      "9S1B": 1.0,
+      "9S18": 0.593,
+      "9S17": 0.156,
+      "10AK": 0.85,
+      "10AJ": 0.7,
+      "10AP": 0.773,
+      "9QBU": 0.8,
+      "9QBV": 0.75
+    },
+    "9S18": {
+      "13DY": 0.128,
+      "13EC": 0.108,
+      "12KD": 0.083,
+      "11KN": 0.515,
+      "9S1B": 0.593,
+      "9S18": 1.0,
+      "9S17": 0.135,
+      "10AK": 0.556,
+      "10AJ": 0.625,
+      "10AP": 0.571,
+      "9QBU": 0.577,
+      "9QBV": 0.538
+    },
+    "9S17": {
+      "13DY": 0.727,
+      "13EC": 0.667,
+      "12KD": 0.833,
+      "11KN": 0.222,
+      "9S1B": 0.156,
+      "9S18": 0.135,
+      "9S17": 1.0,
+      "10AK": 0.161,
+      "10AJ": 0.138,
+      "10AP": 0.188,
+      "9QBU": 0.129,
+      "9QBV": 0.097
+    },
+    "10AK": {
+      "13DY": 0.267,
+      "13EC": 0.207,
+      "12KD": 0.138,
+      "11KN": 0.63,
+      "9S1B": 0.85,
+      "9S18": 0.556,
+      "9S17": 0.161,
+      "10AK": 1.0,
+      "10AJ": 0.737,
+      "10AP": 0.81,
+      "9QBU": 0.944,
+      "9QBV": 0.889
+    },
+    "10AJ": {
+      "13DY": 0.129,
+      "13EC": 0.103,
+      "12KD": 0.111,
+      "11KN": 0.577,
+      "9S1B": 0.7,
+      "9S18": 0.625,
+      "9S17": 0.138,
+      "10AK": 0.737,
+      "10AJ": 1.0,
+      "10AP": 0.75,
+      "9QBU": 0.778,
+      "9QBV": 0.722
+    },
+    "10AP": {
+      "13DY": 0.25,
+      "13EC": 0.233,
+      "12KD": 0.129,
+      "11KN": 0.643,
+      "9S1B": 0.773,
+      "9S18": 0.571,
+      "9S17": 0.188,
+      "10AK": 0.81,
+      "10AJ": 0.75,
+      "10AP": 1.0,
+      "9QBU": 0.762,
+      "9QBV": 0.714
+    },
+    "9QBU": {
+      "13DY": 0.233,
+      "13EC": 0.172,
+      "12KD": 0.103,
+      "11KN": 0.654,
+      "9S1B": 0.8,
+      "9S18": 0.577,
+      "9S17": 0.129,
+      "10AK": 0.944,
+      "10AJ": 0.778,
+      "10AP": 0.762,
+      "9QBU": 1.0,
+      "9QBV": 0.941
+    },
+    "9QBV": {
+      "13DY": 0.2,
+      "13EC": 0.138,
+      "12KD": 0.069,
+      "11KN": 0.615,
+      "9S1B": 0.75,
+      "9S18": 0.538,
+      "9S17": 0.097,
+      "10AK": 0.889,
+      "10AJ": 0.722,
+      "10AP": 0.714,
+      "9QBU": 0.941,
+      "9QBV": 1.0
+    }
+  },
+  "recq_paralog_conservation_audit": {
+    "full_lengths": {
+      "WRN": 1432,
+      "BLM": 1417,
+      "RECQL4": 1208,
+      "RECQL5": 991,
+      "RECQL": 649
+    },
+    "aligned_windows": {
+      "BLM": {
+        "uniprot": "P54132",
+        "window": "635-1065",
+        "nw_score": 542,
+        "seq_identity_pct": 35.73
+      },
+      "RECQL4": {
+        "uniprot": "O94761",
+        "window": "448-895",
+        "nw_score": 360,
+        "seq_identity_pct": 29.59
+      },
+      "RECQL5": {
+        "uniprot": "O94762",
+        "window": "1-445",
+        "nw_score": 521,
+        "seq_identity_pct": 36.34
+      },
+      "RECQL": {
+        "uniprot": "P46063",
+        "window": "58-492",
+        "nw_score": 609,
+        "seq_identity_pct": 37.17
+      }
+    },
+    "motif_sanity_checks": {
+      "BLM": {
+        "walker_A_WRN_571_578": "MPTGGGKS",
+        "walker_B_WRN_668_671": "DEAH",
+        "aligned_to_WRN_C727": "S854",
+        "aligned_to_WRN_G729": "S856",
+        "aligned_to_WRN_F730": "F857"
+      },
+      "RECQL4": {
+        "walker_A_WRN_571_578": "LPTGAGKS",
+        "walker_B_WRN_668_671": "DEAH",
+        "aligned_to_WRN_C727": "G666",
+        "aligned_to_WRN_G729": "A668",
+        "aligned_to_WRN_F730": "P669"
+      },
+      "RECQL5": {
+        "walker_A_WRN_571_578": "MPTGAGKS",
+        "walker_B_WRN_668_671": "DEAH",
+        "aligned_to_WRN_C727": "K217",
+        "aligned_to_WRN_G729": "P219",
+        "aligned_to_WRN_F730": "C220"
+      },
+      "RECQL": {
+        "walker_A_WRN_571_578": "MPTGGGKS",
+        "walker_B_WRN_668_671": "DEVH",
+        "aligned_to_WRN_C727": "T278",
+        "aligned_to_WRN_G729": "S280",
+        "aligned_to_WRN_F730": "F281"
+      },
+      "WRN": {
+        "walker_A_WRN_571_578": "MATGYGKS",
+        "walker_B_WRN_668_671": "DEAH",
+        "aligned_to_WRN_C727": "C727",
+        "aligned_to_WRN_G729": "G729",
+        "aligned_to_WRN_F730": "F730"
+      }
+    }
+  },
+  "core_pocket_recq_conservation": [
+    {
+      "resseq": 727,
+      "wrn_res": "C727",
+      "domain_region": "Hinge_Linker",
+      "n_complexes_of_12": 12,
+      "BLM": "S854",
+      "RECQL4": "G666",
+      "RECQL5": "K217",
+      "RECQL": "T278",
+      "conserved_count_of_5": 1,
+      "wrn_unique": true
+    },
+    {
+      "resseq": 849,
+      "wrn_res": "Y849",
+      "domain_region": "RecA2_D2",
+      "n_complexes_of_12": 12,
+      "BLM": "Y974",
+      "RECQL4": "V799",
+      "RECQL5": "Y344",
+      "RECQL": "Y399",
+      "conserved_count_of_5": 4,
+      "wrn_unique": false
+    },
+    {
+      "resseq": 706,
+      "wrn_res": "A706",
+      "domain_region": "RecA1_D1",
+      "n_complexes_of_12": 11,
+      "BLM": "A833",
+      "RECQL4": "A644",
+      "RECQL5": "A195",
+      "RECQL": "A257",
+      "conserved_count_of_5": 5,
+      "wrn_unique": false
+    },
+    {
+      "resseq": 913,
+      "wrn_res": "I913",
+      "domain_region": "Zn_Domain",
+      "n_complexes_of_12": 10,
+      "BLM": "L1041",
+      "RECQL4": "-",
+      "RECQL5": "I416",
+      "RECQL": "M458",
+      "conserved_count_of_5": 2,
+      "wrn_unique": false
+    },
+    {
+      "resseq": 725,
+      "wrn_res": "I725",
+      "domain_region": "Hinge_Linker",
+      "n_complexes_of_12": 9,
+      "BLM": "V852",
+      "RECQL4": "L664",
+      "RECQL5": "I215",
+      "RECQL": "T276",
+      "conserved_count_of_5": 2,
+      "wrn_unique": false
+    },
+    {
+      "resseq": 711,
+      "wrn_res": "R711",
+      "domain_region": "RecA1_D1",
+      "n_complexes_of_12": 8,
+      "BLM": "Q838",
+      "RECQL4": "A649",
+      "RECQL5": "Q200",
+      "RECQL": "L262",
+      "conserved_count_of_5": 1,
+      "wrn_unique": true
+    },
+    {
+      "resseq": 730,
+      "wrn_res": "F730",
+      "domain_region": "Hinge_Linker",
+      "n_complexes_of_12": 8,
+      "BLM": "F857",
+      "RECQL4": "P669",
+      "RECQL5": "C220",
+      "RECQL": "F281",
+      "conserved_count_of_5": 3,
+      "wrn_unique": false
+    },
+    {
+      "resseq": 731,
+      "wrn_res": "D731",
+      "domain_region": "Hinge_Linker",
+      "n_complexes_of_12": 8,
+      "BLM": "N858",
+      "RECQL4": "V670",
+      "RECQL5": "F221",
+      "RECQL": "N282",
+      "conserved_count_of_5": 1,
+      "wrn_unique": true
+    },
+    {
+      "resseq": 732,
+      "wrn_res": "R732",
+      "domain_region": "Hinge_Linker",
+      "n_complexes_of_12": 8,
+      "BLM": "R859",
+      "RECQL4": "P671",
+      "RECQL5": "R222",
+      "RECQL": "R283",
+      "conserved_count_of_5": 4,
+      "wrn_unique": false
+    },
+    {
+      "resseq": 850,
+      "wrn_res": "Q850",
+      "domain_region": "RecA2_D2",
+      "n_complexes_of_12": 8,
+      "BLM": "Q975",
+      "RECQL4": "Q800",
+      "RECQL5": "Q345",
+      "RECQL": "Q400",
+      "conserved_count_of_5": 5,
+      "wrn_unique": false
+    },
+    {
+      "resseq": 852,
+      "wrn_res": "I852",
+      "domain_region": "RecA2_D2",
+      "n_complexes_of_12": 8,
+      "BLM": "S977",
+      "RECQL4": "V802",
+      "RECQL5": "S347",
+      "RECQL": "S402",
+      "conserved_count_of_5": 1,
+      "wrn_unique": true
+    },
+    {
+      "resseq": 853,
+      "wrn_res": "G853",
+      "domain_region": "RecA2_D2",
+      "n_complexes_of_12": 8,
+      "BLM": "G978",
+      "RECQL4": "G803",
+      "RECQL5": "G348",
+      "RECQL": "G403",
+      "conserved_count_of_5": 5,
+      "wrn_unique": false
+    },
+    {
+      "resseq": 857,
+      "wrn_res": "R857",
+      "domain_region": "RecA2_D2",
+      "n_complexes_of_12": 8,
+      "BLM": "R982",
+      "RECQL4": "R807",
+      "RECQL5": "R352",
+      "RECQL": "R407",
+      "conserved_count_of_5": 5,
+      "wrn_unique": false
+    },
+    {
+      "resseq": 910,
+      "wrn_res": "R910",
+      "domain_region": "Zn_Domain",
+      "n_complexes_of_12": 8,
+      "BLM": "R1038",
+      "RECQL4": "R859",
+      "RECQL5": "H413",
+      "RECQL": "R455",
+      "conserved_count_of_5": 4,
+      "wrn_unique": false
+    },
+    {
+      "resseq": 914,
+      "wrn_res": "L914",
+      "domain_region": "Zn_Domain",
+      "n_complexes_of_12": 8,
+      "BLM": "L1042",
+      "RECQL4": "-",
+      "RECQL5": "A417",
+      "RECQL": "A459",
+      "conserved_count_of_5": 2,
+      "wrn_unique": false
+    },
+    {
+      "resseq": 570,
+      "wrn_res": "V570",
+      "domain_region": "RecA1_D1",
+      "n_complexes_of_12": 7,
+      "BLM": "L688",
+      "RECQL4": "V501",
+      "RECQL5": "C51",
+      "RECQL": "V112",
+      "conserved_count_of_5": 3,
+      "wrn_unique": false
+    },
+    {
+      "resseq": 737,
+      "wrn_res": "L737",
+      "domain_region": "Hinge_Linker",
+      "n_complexes_of_12": 7,
+      "BLM": "Y865",
+      "RECQL4": "L676",
+      "RECQL5": "Y227",
+      "RECQL": "Y288",
+      "conserved_count_of_5": 2,
+      "wrn_unique": false
+    },
+    {
+      "resseq": 726,
+      "wrn_res": "T726",
+      "domain_region": "Hinge_Linker",
+      "n_complexes_of_12": 6,
+      "BLM": "F853",
+      "RECQL4": "H665",
+      "RECQL5": "F216",
+      "RECQL": "F277",
+      "conserved_count_of_5": 1,
+      "wrn_unique": true
+    },
+    {
+      "resseq": 728,
+      "wrn_res": "T728",
+      "domain_region": "Hinge_Linker",
+      "n_complexes_of_12": 5,
+      "BLM": "M855",
+      "RECQL4": "P667",
+      "RECQL5": "T218",
+      "RECQL": "A279",
+      "conserved_count_of_5": 2,
+      "wrn_unique": false
+    },
+    {
+      "resseq": 735,
+      "wrn_res": "L735",
+      "domain_region": "Hinge_Linker",
+      "n_complexes_of_12": 5,
+      "BLM": "L862",
+      "RECQL4": "L674",
+      "RECQL5": "L225",
+      "RECQL": "L286",
+      "conserved_count_of_5": 5,
+      "wrn_unique": false
+    },
+    {
+      "resseq": 846,
+      "wrn_res": "E846",
+      "domain_region": "RecA2_D2",
+      "n_complexes_of_12": 5,
+      "BLM": "E971",
+      "RECQL4": "E796",
+      "RECQL5": "A341",
+      "RECQL": "E396",
+      "conserved_count_of_5": 4,
+      "wrn_unique": false
+    },
+    {
+      "resseq": 917,
+      "wrn_res": "F917",
+      "domain_region": "Zn_Domain",
+      "n_complexes_of_12": 5,
+      "BLM": "F1045",
+      "RECQL4": "-",
+      "RECQL5": "F420",
+      "RECQL": "F462",
+      "conserved_count_of_5": 4,
+      "wrn_unique": false
+    },
+    {
+      "resseq": 528,
+      "wrn_res": "L528",
+      "domain_region": "RecA1_D1",
+      "n_complexes_of_12": 1,
+      "BLM": "L647",
+      "RECQL4": "G460",
+      "RECQL5": "-",
+      "RECQL": "P74",
+      "conserved_count_of_5": 2,
+      "wrn_unique": false
+    }
+  ],
+  "published_acquired_resistance_3d": {
+    "528": {
+      "source": "L528S (Fowler et al. PMID:41656870; chemotype-selective)",
+      "domain_region": "RecA1_D1",
+      "recq_paralogs": {
+        "WRN": "L528",
+        "BLM": "L647",
+        "RECQL4": "G460",
+        "RECQL5": "-",
+        "RECQL": "P74"
+      },
+      "dist_10AK_A1C4L_A": 16.38,
+      "atom_10AK": "CD2",
+      "type_10AK": "distal",
+      "dist_13DY_VVD214_A": "",
+      "atom_13DY": "",
+      "type_13DY": "unmodeled",
+      "dist_9S18_HRO761_A": 14.24,
+      "atom_9S18": "CD2",
+      "type_9S18": "distal",
+      "dist_11KN_MOMA021_A": 3.43,
+      "atom_11KN": "CD2",
+      "type_11KN": "sidechain",
+      "dist_9S19_AGS_A": "",
+      "dist_9S19_ssDNA_A": ""
+    },
+    "727": {
+      "source": "C727R (Fowler et al. PMID:41656870; covalent anchor)",
+      "domain_region": "Hinge_Linker",
+      "recq_paralogs": {
+        "WRN": "C727",
+        "BLM": "S854",
+        "RECQL4": "G666",
+        "RECQL5": "K217",
+        "RECQL": "T278"
+      },
+      "dist_10AK_A1C4L_A": 1.77,
+      "atom_10AK": "SG",
+      "type_10AK": "sidechain",
+      "dist_13DY_VVD214_A": 1.78,
+      "atom_13DY": "SG",
+      "type_13DY": "sidechain",
+      "dist_9S18_HRO761_A": 3.35,
+      "atom_9S18": "O",
+      "type_9S18": "backbone",
+      "dist_11KN_MOMA021_A": 1.76,
+      "atom_11KN": "SG",
+      "type_11KN": "sidechain",
+      "dist_9S19_AGS_A": 11.6,
+      "dist_9S19_ssDNA_A": 23.35
+    },
+    "729": {
+      "source": "G729S (Zhang et al. PMID:43077952; HRO761 hinge resistance + ClinVar 1520427)",
+      "domain_region": "Hinge_Linker",
+      "recq_paralogs": {
+        "WRN": "G729",
+        "BLM": "S856",
+        "RECQL4": "A668",
+        "RECQL5": "P219",
+        "RECQL": "S280"
+      },
+      "dist_10AK_A1C4L_A": 6.68,
+      "atom_10AK": "C",
+      "type_10AK": "distal",
+      "dist_13DY_VVD214_A": 5.91,
+      "atom_13DY": "N",
+      "type_13DY": "backbone",
+      "dist_9S18_HRO761_A": 6.0,
+      "atom_9S18": "N",
+      "type_9S18": "backbone",
+      "dist_11KN_MOMA021_A": 6.46,
+      "atom_11KN": "N",
+      "type_11KN": "distal",
+      "dist_9S19_AGS_A": 10.57,
+      "dist_9S19_ssDNA_A": 23.56
+    },
+    "730": {
+      "source": "F730L (Fowler et al. PMID:41656870 & Zhang et al. PMID:43077952; hinge)",
+      "domain_region": "Hinge_Linker",
+      "recq_paralogs": {
+        "WRN": "F730",
+        "BLM": "F857",
+        "RECQL4": "P669",
+        "RECQL5": "C220",
+        "RECQL": "F281"
+      },
+      "dist_10AK_A1C4L_A": 3.4,
+      "atom_10AK": "O",
+      "type_10AK": "backbone",
+      "dist_13DY_VVD214_A": 7.03,
+      "atom_13DY": "CB",
+      "type_13DY": "distal",
+      "dist_9S18_HRO761_A": 2.86,
+      "atom_9S18": "O",
+      "type_9S18": "backbone",
+      "dist_11KN_MOMA021_A": 2.97,
+      "atom_11KN": "O",
+      "type_11KN": "backbone",
+      "dist_9S19_AGS_A": 12.06,
+      "dist_9S19_ssDNA_A": 19.55
+    }
+  },
+  "clinvar_helicase_census": {
+    "total_clinvar_wrn_missense_queried": 1810,
+    "fetched_variation_ids": 1810,
+    "helicase_core_516_949_nm000553_missense": 544,
+    "raw_significance_counts": {
+      "Uncertain significance": 520,
+      "Unspecified": 1,
+      "Likely pathogenic": 1,
+      "Benign": 1,
+      "Pathogenic/Likely pathogenic": 2,
+      "Conflicting classifications of pathogenicity": 14,
+      "Likely benign": 2,
+      "Benign/Likely benign": 2,
+      "Pathogenic": 1
+    },
+    "group_counts": {
+      "Uncertain_Significance": 520,
+      "Other_or_Not_Provided": 1,
+      "Pathogenic_or_Likely_Pathogenic": 4,
+      "Benign_or_Likely_Benign": 5,
+      "Conflicting": 14
+    },
+    "vcv_xml_verified_count": 104,
+    "within_4p5A_of_allosteric_count": 55,
+    "within_6p0A_of_allosteric_count": 83
+  }
+}

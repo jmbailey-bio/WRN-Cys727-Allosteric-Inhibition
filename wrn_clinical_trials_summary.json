@@ -1,0 +1,113 @@
+{
+  "queries_executed": [
+    "HRO761",
+    "RO7589831",
+    "VVD-133214",
+    "VVD-214",
+    "MOMA-341",
+    "GSK4418959",
+    "IDE275",
+    "NDI-219216",
+    "EIK1005",
+    "\"WRN helicase\"",
+    "\"Werner helicase\"",
+    "\"WRN inhibitor\"",
+    "\"Werner syndrome\" AND helicase"
+  ],
+  "raw_query_hits_total": 19,
+  "unique_nct_candidates_before_verification": 10,
+  "verified_unique_wrn_trials": 8,
+  "excluded_false_positives_count": 2,
+  "excluded_false_positives_log": [
+    {
+      "nct_id": "NCT03898817",
+      "matched_queries": "\"Werner syndrome\" AND helicase",
+      "brief_title": "Pathology of Helicases and Premature Aging: Study by Derivation of hiPS",
+      "reason": "Excluded: no therapeutic WRN helicase inhibitor verified in interventions (taking of cutaneous cells)"
+    },
+    {
+      "nct_id": "NCT05042934",
+      "matched_queries": "\"Werner syndrome\" AND helicase",
+      "brief_title": "Lurbinectedin With or Without Irinotecan in Treating Patients With Relapsed or High Risk Metastatic Ewing Sarcoma",
+      "reason": "Excluded: no therapeutic WRN helicase inhibitor verified in interventions (Fine-Needle Aspiration, Irinotecan, Irinotecan Hydrochloride, Lurbinectedin)"
+    }
+  ],
+  "by_agent": {
+    "HRO761": 1,
+    "RO7589831 (VVD-133214 / VVD-214)": 2,
+    "GSK4418959 (IDE275)": 1,
+    "NDI-219216": 1,
+    "MOMA-341": 1,
+    "EIK1005": 1,
+    "DES-1357": 1
+  },
+  "by_status": {
+    "ACTIVE_NOT_RECRUITING": 3,
+    "RECRUITING": 4,
+    "NOT_YET_RECRUITING": 1
+  },
+  "by_phase": {
+    "PHASE1": 3,
+    "PHASE1; PHASE2": 4,
+    "PHASE2": 1
+  },
+  "by_study_type": {
+    "INTERVENTIONAL": 8
+  },
+  "by_ici_partner_class": {
+    "Explicit_PD1_ICI": 5,
+    "None_Monotherapy": 2,
+    "Generic_Immunotherapy": 1
+  },
+  "healthy_volunteer_trials_count": 0,
+  "enrollment_sums_by_type": {
+    "ACTUAL": 137,
+    "ESTIMATED": 934,
+    "UNSPECIFIED_ENROLLMENT_TYPE": 0,
+    "COMBINED_REPORTED_TOTAL": 1071
+  },
+  "enrollment_by_agent": {
+    "DES-1357": {
+      "n_trials": 1,
+      "ACTUAL": 0,
+      "ESTIMATED": 88,
+      "UNSPECIFIED": 0
+    },
+    "EIK1005": {
+      "n_trials": 1,
+      "ACTUAL": 0,
+      "ESTIMATED": 160,
+      "UNSPECIFIED": 0
+    },
+    "GSK4418959 (IDE275)": {
+      "n_trials": 1,
+      "ACTUAL": 14,
+      "ESTIMATED": 0,
+      "UNSPECIFIED": 0
+    },
+    "HRO761": {
+      "n_trials": 1,
+      "ACTUAL": 123,
+      "ESTIMATED": 0,
+      "UNSPECIFIED": 0
+    },
+    "MOMA-341": {
+      "n_trials": 1,
+      "ACTUAL": 0,
+      "ESTIMATED": 132,
+      "UNSPECIFIED": 0
+    },
+    "NDI-219216": {
+      "n_trials": 1,
+      "ACTUAL": 0,
+      "ESTIMATED": 134,
+      "UNSPECIFIED": 0
+    },
+    "RO7589831 (VVD-133214 / VVD-214)": {
+      "n_trials": 2,
+      "ACTUAL": 0,
+      "ESTIMATED": 420,
+      "UNSPECIFIED": 0
+    }
+  }
+}

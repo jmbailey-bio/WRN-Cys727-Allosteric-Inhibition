@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this study, code, or empirical datasets, please cite it as below."
+type: software
+title: "Conformational Bifurcation of the WRN Cys727 Allosteric Switch: Structural Forensics, Resistance Mapping, Pharmacovigilance, and Analog Design"
+version: 1.0.0
+date-released: 2026-12-07
+authors:
+  - family-names: Bailey
+    given-names: Jacob M.
+    orcid: "https://orcid.org/0009-0000-6433-5772"
+    email: jacob.michael.bailey@gmail.com
+    affiliation: Independent Researcher
+repository-code: "https://github.com/jmbailey-bio/WRN-Cys727-Allosteric-Inhibition"
+license: MIT
+keywords:
+  - WRN helicase
+  - Cys727
+  - covalent allosteric inhibitors
+  - MSI-H cancer
+  - RecQ helicases
+  - Shrake-Rupley SASA
+  - pharmacovigilance
+  - RDKit

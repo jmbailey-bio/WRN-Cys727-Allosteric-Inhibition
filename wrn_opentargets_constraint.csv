@@ -1,0 +1,8 @@
+gene_symbol,ensembl_id,gene_role,mendelian_syndrome,lof_oe,lof_oe_lower,lof_oe_upper_LOEUF,lof_pLI,lof_obs,lof_exp,mis_oe,mis_z_score,syn_z_score,sm_tractability_flags,safety_liabilities_count,known_drugs_count,associated_diseases_count,top_associated_disease
+WRN,ENSG00000165392,RecQ_Helicase_Target,Werner syndrome (AR progeroid / cancer predisposition),0.825,0.722,0.945,2.834e-41,149,180.7,0.977,0.405,0.523,Structure with Ligand; High-Quality Ligand,0,0,905,Werner syndrome (0.829)
+BLM,ENSG00000197299,RecQ_Paralog,Bloom syndrome (AR genome instability / cancer predisposition),0.702,0.595,0.832,2.687e-22,95,135.4,0.912,1.525,1.701,Structure with Ligand; High-Quality Ligand; Druggable Family,0,0,456,Bloom syndrome (0.85)
+RECQL4,ENSG00000160957,RecQ_Paralog,Rothmund-Thomson / RAPADILINO / Baller-Gerold (AR),1.228,1.079,1.401,0.000e+00,158,128.6,1.39,-6.753,-7.262,,0,0,1205,Rothmund-Thomson syndrome type 2 (0.83)
+RECQL5,ENSG00000108469,RecQ_Paralog,No established monogenic Mendelian syndrome,0.851,0.716,1.016,1.283e-25,88,103.4,0.959,0.622,-1.167,Structure with Ligand,0,0,99,myoepithelial tumor (0.111)
+RECQL,ENSG00000004700,RecQ_Paralog,RECON syndrome (AR; rare),0.962,0.797,1.169,2.549e-24,73,75.8,0.905,1.122,0.239,Structure with Ligand; Druggable Family,0,0,170,RECON progeroid syndrome (0.595)
+MLH1,ENSG00000076242,MMR_Control,Lynch syndrome (AD) / CMMRD (AR),0.402,0.309,0.528,4.825e-01,37,92.1,0.947,0.688,-0.299,Structure with Ligand; Med-Quality Pocket,0,0,1134,Lynch syndrome (0.848)
+MSH2,ENSG00000095002,MMR_Control,Lynch syndrome (AD) / CMMRD (AR),0.466,0.37,0.593,2.954e-04,48,103.0,1.303,-4.312,-1.81,Structure with Ligand; High-Quality Pocket,0,0,874,Lynch syndrome (0.891)

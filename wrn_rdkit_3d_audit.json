@@ -1,0 +1,812 @@
+{
+  "protocol": {
+    "conformer_generator": "RDKit ETKDGv3 (numConfs=200, randomSeed=20261207, useSmallRingTorsions=True, pruneRmsThresh=0.25 for large 9S18 scaffolds)",
+    "force_field": "MMFF94 (dielectric=4.0 protein-interior screening for flexible 9S18 macro-scaffolds; standard MMFF94 for compact Series A scaffolds; maxIters=400)",
+    "clash_cutoff_A": 2.5,
+    "covalent_clash_note": "Series A covalent hypotheses are evaluated as unreacted free-drug graphs (no covalent bond formed); severe clashes <2.50 A are reported both full-complex (all protein heavy atoms) and excluding Cys727.SG (pre-reactive nucleophilic approach), alongside exact electrophile beta-carbon to Cys727.SG distance.",
+    "conformer_ranking_note": "Conformer selection ranks by clash count first ((clashes_excl_sg, valid_prereactive_betaC_le_4A, core_rmsd)), so '0 refit clashes' audits geometric feasibility rather than equilibrium Boltzmann conformer occupancy.",
+    "refit_bounds": "max_shift <= 0.75 A, max_rot <= 10.0 deg",
+    "reca1_cross_state_ca_count": 189,
+    "reca1_cross_state_note": "189 common RecA1 C-alpha residues (530-724) across the 6 template/cross-state structures (10AK, 9QBU, 13DY, 9S18, 9S19, 9S1A), versus 184 common RecA1 C-alpha residues across all 14 structures in pdb_wrn_allosteric_sasa.py."
+  },
+  "analogs": {
+    "WRN-COV-1": {
+      "design_intent": "Untested computational hypothesis: replace solvent-exposed N-benzyl (C13 SASA 21.89 A2) on 1.37 A 10AK with pyridin-4-ylmethyl to lower cLogP while preserving (R)-cyclic vinyl sulfone alignment to Cys727 SG.",
+      "expected_heterocycles": [
+        "1H-pyrrole",
+        "pyridine",
+        "2,3-dihydrothiophene-1,1-dioxide"
+      ],
+      "rdkit_ring_graph_audit": {
+        "rings": [
+          {
+            "size": 5,
+            "aromatic": true,
+            "n_N": 1,
+            "n_O": 0,
+            "n_S": 0
+          },
+          {
+            "size": 5,
+            "aromatic": false,
+            "n_N": 0,
+            "n_O": 0,
+            "n_S": 1
+          },
+          {
+            "size": 6,
+            "aromatic": true,
+            "n_N": 0,
+            "n_O": 0,
+            "n_S": 0
+          },
+          {
+            "size": 6,
+            "aromatic": true,
+            "n_N": 1,
+            "n_O": 0,
+            "n_S": 0
+          }
+        ],
+        "snar_halo_sulfonyl_alerts": [],
+        "snar_latent_aryloxy_alerts": []
+      },
+      "brenk_descriptions": "None",
+      "mcs_strict_atoms": 28,
+      "mcs_relaxed_atoms": 29,
+      "mcs_relaxed_element_mismatches": [
+        "N19->C20"
+      ],
+      "primary_alignment_mode": "strict_element_mcs",
+      "best_core_rmsd_unconstrained_A": 0.808,
+      "direct_overlay": {
+        "core_rmsd_A": 1.237,
+        "clashes_full_lt2p5A": 3,
+        "min_dist_full_A": 1.87,
+        "clashes_excl_sg_lt2p5A": 2,
+        "min_dist_excl_sg_A": 1.87,
+        "beta_c_to_cys727_sg_A": 2.5
+      },
+      "bounded_refit": {
+        "clashes_full_lt2p5A": 0,
+        "min_dist_full_A": 2.548,
+        "clashes_excl_sg_lt2p5A": 0,
+        "min_dist_excl_sg_A": 2.548,
+        "shift_A": 0.009,
+        "rot_deg": 8.5,
+        "beta_c_to_cys727_sg_A": 2.88,
+        "cys727_sg_contacts_lt2p5A": []
+      },
+      "alignment_subset_sensitivity": {
+        "score_tuple": [
+          2,
+          1.4467
+        ],
+        "core_rmsd_A": 1.447,
+        "clashes_excl_sg": 2
+      },
+      "rigid_mutant_9S18_audit": {},
+      "cross_state_audit": {
+        "active_9S19_clashes_lt2p5A": 58,
+        "active_9S19_min_dist_A": 0.919,
+        "apo_9S1A_clashes_lt2p5A": 19,
+        "apo_9S1A_min_dist_A": 0.833
+      }
+    },
+    "WRN-COV-2": {
+      "design_intent": "Untested computational hypothesis: alpha-methyl substitution on the 10AK cyclic vinyl sulfone to test steric/electronic thiol-reactivity tuning without perturbing beta-carbon trajectory toward Cys727 SG. Note: introduces a new alpha-stereocenter (potential diastereomeric adduct mixture) upon Cys727 conjugate addition.",
+      "expected_heterocycles": [
+        "1H-pyrrole",
+        "pyridine",
+        "2,3-dihydrothiophene-1,1-dioxide"
+      ],
+      "rdkit_ring_graph_audit": {
+        "rings": [
+          {
+            "size": 5,
+            "aromatic": false,
+            "n_N": 0,
+            "n_O": 0,
+            "n_S": 1
+          },
+          {
+            "size": 5,
+            "aromatic": true,
+            "n_N": 1,
+            "n_O": 0,
+            "n_S": 0
+          },
+          {
+            "size": 6,
+            "aromatic": true,
+            "n_N": 1,
+            "n_O": 0,
+            "n_S": 0
+          },
+          {
+            "size": 6,
+            "aromatic": true,
+            "n_N": 0,
+            "n_O": 0,
+            "n_S": 0
+          }
+        ],
+        "snar_halo_sulfonyl_alerts": [],
+        "snar_latent_aryloxy_alerts": []
+      },
+      "brenk_descriptions": "None",
+      "mcs_strict_atoms": 28,
+      "mcs_relaxed_atoms": 29,
+      "mcs_relaxed_element_mismatches": [
+        "N9->C20"
+      ],
+      "primary_alignment_mode": "strict_element_mcs",
+      "best_core_rmsd_unconstrained_A": 1.008,
+      "direct_overlay": {
+        "core_rmsd_A": 1.375,
+        "clashes_full_lt2p5A": 3,
+        "min_dist_full_A": 1.853,
+        "clashes_excl_sg_lt2p5A": 2,
+        "min_dist_excl_sg_A": 1.853,
+        "beta_c_to_cys727_sg_A": 2.41
+      },
+      "bounded_refit": {
+        "clashes_full_lt2p5A": 0,
+        "min_dist_full_A": 2.548,
+        "clashes_excl_sg_lt2p5A": 0,
+        "min_dist_excl_sg_A": 2.548,
+        "shift_A": 0.034,
+        "rot_deg": 8.23,
+        "beta_c_to_cys727_sg_A": 2.7,
+        "cys727_sg_contacts_lt2p5A": []
+      },
+      "alignment_subset_sensitivity": {
+        "score_tuple": [
+          2,
+          1.5709
+        ],
+        "core_rmsd_A": 1.571,
+        "clashes_excl_sg": 2
+      },
+      "rigid_mutant_9S18_audit": {},
+      "cross_state_audit": {
+        "active_9S19_clashes_lt2p5A": 68,
+        "active_9S19_min_dist_A": 0.866,
+        "apo_9S1A_clashes_lt2p5A": 23,
+        "apo_9S1A_min_dist_A": 0.869
+      }
+    },
+    "WRN-COV-3": {
+      "design_intent": "Untested computational hypothesis: replace GSK5819992 (9QBU, 2.10 A) unsubstituted acrylamide with reactivity-modulated alpha-fluoroacrylamide and compact spiro-heptane cap to azetidine (-22.07 Da, 449.47 -> 427.40 Da, lower cLogP) in State II. Transparently carries brenk_alerts=1 (Michael_acceptor_1) and retains 2 full-complex contacts <2.50 A against Cys727.SG (alpha-C 2.304 A, alpha-F 2.409 A, closer to the thiolate than electrophilic beta-C at 2.68 A), requiring acrylamide dihedral relaxation for productive Burgi-Dunitz attack.",
+      "expected_heterocycles": [
+        "piperazine",
+        "azetidine"
+      ],
+      "rdkit_ring_graph_audit": {
+        "rings": [
+          {
+            "size": 4,
+            "aromatic": false,
+            "n_N": 1,
+            "n_O": 0,
+            "n_S": 0
+          },
+          {
+            "size": 6,
+            "aromatic": false,
+            "n_N": 2,
+            "n_O": 0,
+            "n_S": 0
+          },
+          {
+            "size": 6,
+            "aromatic": true,
+            "n_N": 0,
+            "n_O": 0,
+            "n_S": 0
+          }
+        ],
+        "snar_halo_sulfonyl_alerts": [],
+        "snar_latent_aryloxy_alerts": []
+      },
+      "brenk_descriptions": "Michael_acceptor_1",
+      "mcs_strict_atoms": 29,
+      "mcs_relaxed_atoms": 29,
+      "mcs_relaxed_element_mismatches": [],
+      "primary_alignment_mode": "strict_element_mcs",
+      "best_core_rmsd_unconstrained_A": 0.815,
+      "direct_overlay": {
+        "core_rmsd_A": 1.023,
+        "clashes_full_lt2p5A": 2,
+        "min_dist_full_A": 2.304,
+        "clashes_excl_sg_lt2p5A": 0,
+        "min_dist_excl_sg_A": 2.831,
+        "beta_c_to_cys727_sg_A": 2.68
+      },
+      "bounded_refit": {
+        "clashes_full_lt2p5A": 2,
+        "min_dist_full_A": 2.304,
+        "clashes_excl_sg_lt2p5A": 0,
+        "min_dist_excl_sg_A": 2.831,
+        "shift_A": 0.0,
+        "rot_deg": 0.0,
+        "beta_c_to_cys727_sg_A": 2.68,
+        "cys727_sg_contacts_lt2p5A": [
+          {
+            "atom_idx": 1,
+            "element": "C",
+            "dist_to_cys727_sg_A": 2.304
+          },
+          {
+            "atom_idx": 2,
+            "element": "F",
+            "dist_to_cys727_sg_A": 2.409
+          }
+        ]
+      },
+      "alignment_subset_sensitivity": {
+        "score_tuple": [
+          0,
+          1.0231
+        ],
+        "core_rmsd_A": 1.023,
+        "clashes_excl_sg": 0
+      },
+      "rigid_mutant_9S18_audit": {},
+      "cross_state_audit": {
+        "active_9S19_clashes_lt2p5A": 45,
+        "active_9S19_min_dist_A": 0.626,
+        "apo_9S1A_clashes_lt2p5A": 31,
+        "apo_9S1A_min_dist_A": 0.519
+      }
+    },
+    "WRN-COV-4": {
+      "design_intent": "Untested computational hypothesis: State-I near-apo (F730L-distal 7.03 A) VVD-214 (13DY) matched pair adding an alpha-methyl group to the (E)-vinyl sulfone warhead to probe thiol-reactivity tuning while retaining State-I conformational selectivity. Note: inherits VVD-214's 4-aryloxypyrimidine motif (latent SNAr-susceptible leaving group requiring thiol-stability testing) and introduces a new alpha-stereocenter (potential diastereomeric adduct mixture) upon Cys727 conjugate addition.",
+      "expected_heterocycles": [
+        "pyrimidine"
+      ],
+      "rdkit_ring_graph_audit": {
+        "rings": [
+          {
+            "size": 3,
+            "aromatic": false,
+            "n_N": 0,
+            "n_O": 0,
+            "n_S": 0
+          },
+          {
+            "size": 6,
+            "aromatic": true,
+            "n_N": 2,
+            "n_O": 0,
+            "n_S": 0
+          },
+          {
+            "size": 6,
+            "aromatic": true,
+            "n_N": 0,
+            "n_O": 0,
+            "n_S": 0
+          }
+        ],
+        "snar_halo_sulfonyl_alerts": [],
+        "snar_latent_aryloxy_alerts": [
+          "4-aryloxypyrimidine"
+        ]
+      },
+      "brenk_descriptions": "None",
+      "mcs_strict_atoms": 30,
+      "mcs_relaxed_atoms": 30,
+      "mcs_relaxed_element_mismatches": [],
+      "primary_alignment_mode": "strict_element_mcs",
+      "best_core_rmsd_unconstrained_A": 1.105,
+      "direct_overlay": {
+        "core_rmsd_A": 1.169,
+        "clashes_full_lt2p5A": 0,
+        "min_dist_full_A": 2.56,
+        "clashes_excl_sg_lt2p5A": 0,
+        "min_dist_excl_sg_A": 2.56,
+        "beta_c_to_cys727_sg_A": 2.64
+      },
+      "bounded_refit": {
+        "clashes_full_lt2p5A": 0,
+        "min_dist_full_A": 2.56,
+        "clashes_excl_sg_lt2p5A": 0,
+        "min_dist_excl_sg_A": 2.56,
+        "shift_A": 0.0,
+        "rot_deg": 0.0,
+        "beta_c_to_cys727_sg_A": 2.64,
+        "cys727_sg_contacts_lt2p5A": []
+      },
+      "alignment_subset_sensitivity": {
+        "score_tuple": [
+          0,
+          1.1687
+        ],
+        "core_rmsd_A": 1.169,
+        "clashes_excl_sg": 0
+      },
+      "rigid_mutant_9S18_audit": {},
+      "cross_state_audit": {
+        "active_9S19_clashes_lt2p5A": 71,
+        "active_9S19_min_dist_A": 0.427,
+        "apo_9S1A_clashes_lt2p5A": 35,
+        "apo_9S1A_min_dist_A": 0.431
+      }
+    },
+    "WRN-NC-1": {
+      "design_intent": "Untested computational hypothesis: saturate solvent-exposed 3,6-dihydro-2H-pyran olefin of HRO761 (O31 SASA 15.40 A2) to tetrahydro-2H-pyran-4-yl to remove alkene liability while preserving Cys727-independent State-II binding.",
+      "expected_heterocycles": [
+        "[1,2,4]triazolo[1,5-a]pyrimidin-7-one",
+        "piperazine",
+        "pyrimidine",
+        "tetrahydro-2H-pyran"
+      ],
+      "rdkit_ring_graph_audit": {
+        "rings": [
+          {
+            "size": 5,
+            "aromatic": true,
+            "n_N": 3,
+            "n_O": 0,
+            "n_S": 0
+          },
+          {
+            "size": 6,
+            "aromatic": true,
+            "n_N": 2,
+            "n_O": 0,
+            "n_S": 0
+          },
+          {
+            "size": 6,
+            "aromatic": false,
+            "n_N": 2,
+            "n_O": 0,
+            "n_S": 0
+          },
+          {
+            "size": 6,
+            "aromatic": true,
+            "n_N": 2,
+            "n_O": 0,
+            "n_S": 0
+          },
+          {
+            "size": 6,
+            "aromatic": false,
+            "n_N": 0,
+            "n_O": 1,
+            "n_S": 0
+          },
+          {
+            "size": 6,
+            "aromatic": true,
+            "n_N": 0,
+            "n_O": 0,
+            "n_S": 0
+          }
+        ],
+        "snar_halo_sulfonyl_alerts": [],
+        "snar_latent_aryloxy_alerts": []
+      },
+      "brenk_descriptions": "None",
+      "mcs_strict_atoms": 49,
+      "mcs_relaxed_atoms": 49,
+      "mcs_relaxed_element_mismatches": [],
+      "primary_alignment_mode": "strict_element_mcs",
+      "best_core_rmsd_unconstrained_A": 0.932,
+      "direct_overlay": {
+        "core_rmsd_A": 0.932,
+        "clashes_full_lt2p5A": 2,
+        "min_dist_full_A": 2.395,
+        "clashes_excl_sg_lt2p5A": 2,
+        "min_dist_excl_sg_A": 2.395,
+        "beta_c_to_cys727_sg_A": ""
+      },
+      "bounded_refit": {
+        "clashes_full_lt2p5A": 0,
+        "min_dist_full_A": 2.549,
+        "clashes_excl_sg_lt2p5A": 0,
+        "min_dist_excl_sg_A": 2.549,
+        "shift_A": 0.014,
+        "rot_deg": 5.37,
+        "beta_c_to_cys727_sg_A": "",
+        "cys727_sg_contacts_lt2p5A": []
+      },
+      "alignment_subset_sensitivity": {
+        "score_tuple": [
+          2,
+          0.9322
+        ],
+        "core_rmsd_A": 0.932,
+        "clashes_excl_sg": 2
+      },
+      "rigid_mutant_9S18_audit": {
+        "WT": {
+          "clashes_lt2p5A": 0,
+          "min_dist_A": 2.549
+        },
+        "C727A": {
+          "clashes_lt2p5A": 0,
+          "min_dist_A": 2.549
+        },
+        "C727S": {
+          "clashes_lt2p5A": 0,
+          "min_dist_A": 2.549
+        },
+        "C727R": {
+          "clashes_lt2p5A": 2,
+          "min_dist_A": 1.656
+        }
+      },
+      "cross_state_audit": {
+        "active_9S19_clashes_lt2p5A": 48,
+        "active_9S19_min_dist_A": 0.35,
+        "apo_9S1A_clashes_lt2p5A": 0,
+        "apo_9S1A_min_dist_A": 2.775
+      }
+    },
+    "WRN-NC-2": {
+      "design_intent": "Untested computational hypothesis: combine THP saturation with ortho-Cl to ortho-F aniline swap (-16.45 Da, -0.51 cLogP) to lower lipophilicity and test C727A/C727S steric invariance. Explicit trade-off: forfeits HRO761's crystallographic Cl23...F730.O (2.865 A) halogen-bond contact.",
+      "expected_heterocycles": [
+        "[1,2,4]triazolo[1,5-a]pyrimidin-7-one",
+        "piperazine",
+        "pyrimidine",
+        "tetrahydro-2H-pyran"
+      ],
+      "rdkit_ring_graph_audit": {
+        "rings": [
+          {
+            "size": 5,
+            "aromatic": true,
+            "n_N": 3,
+            "n_O": 0,
+            "n_S": 0
+          },
+          {
+            "size": 6,
+            "aromatic": true,
+            "n_N": 2,
+            "n_O": 0,
+            "n_S": 0
+          },
+          {
+            "size": 6,
+            "aromatic": false,
+            "n_N": 2,
+            "n_O": 0,
+            "n_S": 0
+          },
+          {
+            "size": 6,
+            "aromatic": true,
+            "n_N": 2,
+            "n_O": 0,
+            "n_S": 0
+          },
+          {
+            "size": 6,
+            "aromatic": false,
+            "n_N": 0,
+            "n_O": 1,
+            "n_S": 0
+          },
+          {
+            "size": 6,
+            "aromatic": true,
+            "n_N": 0,
+            "n_O": 0,
+            "n_S": 0
+          }
+        ],
+        "snar_halo_sulfonyl_alerts": [],
+        "snar_latent_aryloxy_alerts": []
+      },
+      "brenk_descriptions": "None",
+      "mcs_strict_atoms": 48,
+      "mcs_relaxed_atoms": 49,
+      "mcs_relaxed_element_mismatches": [
+        "F48->Cl31"
+      ],
+      "primary_alignment_mode": "strict_element_mcs",
+      "best_core_rmsd_unconstrained_A": 0.949,
+      "direct_overlay": {
+        "core_rmsd_A": 1.045,
+        "clashes_full_lt2p5A": 2,
+        "min_dist_full_A": 1.915,
+        "clashes_excl_sg_lt2p5A": 2,
+        "min_dist_excl_sg_A": 1.915,
+        "beta_c_to_cys727_sg_A": ""
+      },
+      "bounded_refit": {
+        "clashes_full_lt2p5A": 0,
+        "min_dist_full_A": 2.545,
+        "clashes_excl_sg_lt2p5A": 0,
+        "min_dist_excl_sg_A": 2.545,
+        "shift_A": 0.113,
+        "rot_deg": 6.75,
+        "beta_c_to_cys727_sg_A": "",
+        "cys727_sg_contacts_lt2p5A": []
+      },
+      "alignment_subset_sensitivity": {
+        "score_tuple": [
+          2,
+          1.0507
+        ],
+        "core_rmsd_A": 1.051,
+        "clashes_excl_sg": 2
+      },
+      "rigid_mutant_9S18_audit": {
+        "WT": {
+          "clashes_lt2p5A": 0,
+          "min_dist_A": 2.545
+        },
+        "C727A": {
+          "clashes_lt2p5A": 0,
+          "min_dist_A": 2.545
+        },
+        "C727S": {
+          "clashes_lt2p5A": 0,
+          "min_dist_A": 2.545
+        },
+        "C727R": {
+          "clashes_lt2p5A": 3,
+          "min_dist_A": 1.358
+        }
+      },
+      "cross_state_audit": {
+        "active_9S19_clashes_lt2p5A": 57,
+        "active_9S19_min_dist_A": 0.371,
+        "apo_9S1A_clashes_lt2p5A": 4,
+        "apo_9S1A_min_dist_A": 2.257
+      }
+    },
+    "WRN-NC-3": {
+      "design_intent": "Untested Veber-TPSA vs. affinity trade-off probe: remove 5-hydroxy on pyrimidine-4-carbonyl (O49 SASA 9.38 A2) plus THP saturation to bring TPSA below Veber 140 A2 ceiling (160.08 -> 139.85 A2) and reduce HBD (2 -> 1), deliberately sacrificing HRO761's direct 2.84 A O49...Gly827.N H-bond, two bridging crystallographic waters (HOH1191 2.86 A, HOH1151 2.95 A), and 3.00 A intramolecular O49...O41 amide H-bond (explaining 1.741 A overlay RMSD).",
+      "expected_heterocycles": [
+        "[1,2,4]triazolo[1,5-a]pyrimidin-7-one",
+        "piperazine",
+        "pyrimidine",
+        "tetrahydro-2H-pyran"
+      ],
+      "rdkit_ring_graph_audit": {
+        "rings": [
+          {
+            "size": 5,
+            "aromatic": true,
+            "n_N": 3,
+            "n_O": 0,
+            "n_S": 0
+          },
+          {
+            "size": 6,
+            "aromatic": true,
+            "n_N": 2,
+            "n_O": 0,
+            "n_S": 0
+          },
+          {
+            "size": 6,
+            "aromatic": false,
+            "n_N": 2,
+            "n_O": 0,
+            "n_S": 0
+          },
+          {
+            "size": 6,
+            "aromatic": true,
+            "n_N": 2,
+            "n_O": 0,
+            "n_S": 0
+          },
+          {
+            "size": 6,
+            "aromatic": false,
+            "n_N": 0,
+            "n_O": 1,
+            "n_S": 0
+          },
+          {
+            "size": 6,
+            "aromatic": true,
+            "n_N": 0,
+            "n_O": 0,
+            "n_S": 0
+          }
+        ],
+        "snar_halo_sulfonyl_alerts": [],
+        "snar_latent_aryloxy_alerts": []
+      },
+      "brenk_descriptions": "None",
+      "mcs_strict_atoms": 48,
+      "mcs_relaxed_atoms": 48,
+      "mcs_relaxed_element_mismatches": [],
+      "primary_alignment_mode": "strict_element_mcs",
+      "best_core_rmsd_unconstrained_A": 0.983,
+      "direct_overlay": {
+        "core_rmsd_A": 1.741,
+        "clashes_full_lt2p5A": 1,
+        "min_dist_full_A": 2.398,
+        "clashes_excl_sg_lt2p5A": 1,
+        "min_dist_excl_sg_A": 2.398,
+        "beta_c_to_cys727_sg_A": ""
+      },
+      "bounded_refit": {
+        "clashes_full_lt2p5A": 0,
+        "min_dist_full_A": 2.547,
+        "clashes_excl_sg_lt2p5A": 0,
+        "min_dist_excl_sg_A": 2.547,
+        "shift_A": 0.054,
+        "rot_deg": 5.12,
+        "beta_c_to_cys727_sg_A": "",
+        "cys727_sg_contacts_lt2p5A": []
+      },
+      "alignment_subset_sensitivity": {
+        "score_tuple": [
+          1,
+          1.741
+        ],
+        "core_rmsd_A": 1.741,
+        "clashes_excl_sg": 1
+      },
+      "rigid_mutant_9S18_audit": {
+        "WT": {
+          "clashes_lt2p5A": 0,
+          "min_dist_A": 2.547
+        },
+        "C727A": {
+          "clashes_lt2p5A": 0,
+          "min_dist_A": 2.547
+        },
+        "C727S": {
+          "clashes_lt2p5A": 0,
+          "min_dist_A": 2.547
+        },
+        "C727R": {
+          "clashes_lt2p5A": 6,
+          "min_dist_A": 1.252
+        }
+      },
+      "cross_state_audit": {
+        "active_9S19_clashes_lt2p5A": 36,
+        "active_9S19_min_dist_A": 0.545,
+        "apo_9S1A_clashes_lt2p5A": 0,
+        "apo_9S1A_min_dist_A": 2.663
+      }
+    },
+    "WRN-NC-4": {
+      "design_intent": "Untested Veber-TPSA vs. affinity trade-off probe: integrated MW/TPSA/cLogP reduction (-44.46 Da vs HRO761; TPSA 139.85 A2; cLogP 2.95) trimming C5-ethyl to C5-methyl alongside THP, 2-F aniline, and des-hydroxy pyrimidine for Cys727-independent allostery, deliberately sacrificing HRO761's direct 2.84 A O49...Gly827.N H-bond, two bridging waters (HOH1191 2.86 A, HOH1151 2.95 A), 3.00 A intramolecular O49...O41 H-bond, and Cl23...F730.O (2.865 A) halogen-bond contact.",
+      "expected_heterocycles": [
+        "[1,2,4]triazolo[1,5-a]pyrimidin-7-one",
+        "piperazine",
+        "pyrimidine",
+        "tetrahydro-2H-pyran"
+      ],
+      "rdkit_ring_graph_audit": {
+        "rings": [
+          {
+            "size": 5,
+            "aromatic": true,
+            "n_N": 3,
+            "n_O": 0,
+            "n_S": 0
+          },
+          {
+            "size": 6,
+            "aromatic": true,
+            "n_N": 2,
+            "n_O": 0,
+            "n_S": 0
+          },
+          {
+            "size": 6,
+            "aromatic": false,
+            "n_N": 2,
+            "n_O": 0,
+            "n_S": 0
+          },
+          {
+            "size": 6,
+            "aromatic": true,
+            "n_N": 2,
+            "n_O": 0,
+            "n_S": 0
+          },
+          {
+            "size": 6,
+            "aromatic": true,
+            "n_N": 0,
+            "n_O": 0,
+            "n_S": 0
+          },
+          {
+            "size": 6,
+            "aromatic": false,
+            "n_N": 0,
+            "n_O": 1,
+            "n_S": 0
+          }
+        ],
+        "snar_halo_sulfonyl_alerts": [],
+        "snar_latent_aryloxy_alerts": []
+      },
+      "brenk_descriptions": "None",
+      "mcs_strict_atoms": 46,
+      "mcs_relaxed_atoms": 47,
+      "mcs_relaxed_element_mismatches": [
+        "F28->Cl31"
+      ],
+      "primary_alignment_mode": "strict_element_mcs",
+      "best_core_rmsd_unconstrained_A": 0.944,
+      "direct_overlay": {
+        "core_rmsd_A": 0.944,
+        "clashes_full_lt2p5A": 1,
+        "min_dist_full_A": 2.471,
+        "clashes_excl_sg_lt2p5A": 1,
+        "min_dist_excl_sg_A": 2.471,
+        "beta_c_to_cys727_sg_A": ""
+      },
+      "bounded_refit": {
+        "clashes_full_lt2p5A": 0,
+        "min_dist_full_A": 2.55,
+        "clashes_excl_sg_lt2p5A": 0,
+        "min_dist_excl_sg_A": 2.55,
+        "shift_A": 0.003,
+        "rot_deg": 0.82,
+        "beta_c_to_cys727_sg_A": "",
+        "cys727_sg_contacts_lt2p5A": []
+      },
+      "alignment_subset_sensitivity": {
+        "score_tuple": [
+          1,
+          0.936
+        ],
+        "core_rmsd_A": 0.936,
+        "clashes_excl_sg": 1
+      },
+      "rigid_mutant_9S18_audit": {
+        "WT": {
+          "clashes_lt2p5A": 0,
+          "min_dist_A": 2.55
+        },
+        "C727A": {
+          "clashes_lt2p5A": 0,
+          "min_dist_A": 2.55
+        },
+        "C727S": {
+          "clashes_lt2p5A": 0,
+          "min_dist_A": 2.55
+        },
+        "C727R": {
+          "clashes_lt2p5A": 3,
+          "min_dist_A": 1.543
+        }
+      },
+      "cross_state_audit": {
+        "active_9S19_clashes_lt2p5A": 51,
+        "active_9S19_min_dist_A": 0.381,
+        "apo_9S1A_clashes_lt2p5A": 1,
+        "apo_9S1A_min_dist_A": 2.354
+      }
+    }
+  },
+  "hro761_native_9S18_mutant_baseline": {
+    "WT": {
+      "clashes_lt2p5A": 0,
+      "min_dist_A": 2.803
+    },
+    "C727A": {
+      "clashes_lt2p5A": 0,
+      "min_dist_A": 2.803
+    },
+    "C727S": {
+      "clashes_lt2p5A": 0,
+      "min_dist_A": 2.803
+    },
+    "C727R": {
+      "clashes_lt2p5A": 3,
+      "min_dist_A": 2.197
+    }
+  }
+}

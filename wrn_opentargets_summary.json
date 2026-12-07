@@ -1,0 +1,501 @@
+{
+  "source": "Open Targets Platform v4 GraphQL (live)",
+  "lof_score_field_note": "The Open Targets Platform v4 geneticConstraint(constraintType='lof').score field reports gnomAD's loss-of-function intolerance score (pLI proxy / constraint score).",
+  "recessive_constraint_interpretation_note": "gnomAD LOEUF and pLI quantify heterozygous loss-of-function selection against single-copy carriers. Autosomal-recessive DNA-repair syndromes (Werner/WRN, Bloom/BLM, Rothmund-Thomson/RECQL4) therefore typically display moderate-to-high heterozygous LOEUF despite severe biallelic progeroid and genome-instability phenotypes; conversely, autosomal-dominant Lynch syndrome genes (MLH1, MSH2) exhibit stronger heterozygous LOF depletion.",
+  "genes": {
+    "WRN": {
+      "ensembl_id": "ENSG00000165392",
+      "approved_name": "WRN RecQ like helicase",
+      "genetic_constraint": {
+        "syn": {
+          "constraintType": "syn",
+          "exp": 568.8900146484375,
+          "obs": 548,
+          "oe": 0.9632800221443176,
+          "oeLower": 0.8983100056648254,
+          "oeUpper": 1.0338000059127808,
+          "score": 0.5225300192832947,
+          "upperBin": null,
+          "upperBin6": null,
+          "upperRank": null
+        },
+        "mis": {
+          "constraintType": "mis",
+          "exp": 1700.0999755859375,
+          "obs": 1661,
+          "oe": 0.9769899845123291,
+          "oeLower": 0.938480019569397,
+          "oeUpper": 1.0174000263214111,
+          "score": 0.40459001064300537,
+          "upperBin": null,
+          "upperBin6": null,
+          "upperRank": null
+        },
+        "lof": {
+          "constraintType": "lof",
+          "exp": 180.6999969482422,
+          "obs": 149,
+          "oe": 0.8245499730110168,
+          "oeLower": 0.7218400239944458,
+          "oeUpper": 0.9446300268173218,
+          "score": 2.8338458844040776e-41,
+          "upperBin": 5,
+          "upperBin6": 3,
+          "upperRank": 9649
+        }
+      },
+      "sm_tractability_positive": [
+        "Structure with Ligand",
+        "High-Quality Ligand"
+      ],
+      "safety_liabilities": [],
+      "known_drugs_count": 0,
+      "known_drugs_sample": [],
+      "top_associated_diseases": [
+        [
+          "Werner syndrome",
+          0.829
+        ],
+        [
+          "cancer",
+          0.555
+        ],
+        [
+          "melanoma",
+          0.444
+        ],
+        [
+          "thyroid gland carcinoma",
+          0.44
+        ],
+        [
+          "gastric carcinoma",
+          0.438
+        ]
+      ]
+    },
+    "BLM": {
+      "ensembl_id": "ENSG00000197299",
+      "approved_name": "BLM RecQ like helicase",
+      "genetic_constraint": {
+        "syn": {
+          "constraintType": "syn",
+          "exp": 589.1799926757812,
+          "obs": 520,
+          "oe": 0.8825899958610535,
+          "oeLower": 0.8215399980545044,
+          "oeUpper": 0.94896000623703,
+          "score": 1.7005000114440918,
+          "upperBin": null,
+          "upperBin6": null,
+          "upperRank": null
+        },
+        "mis": {
+          "constraintType": "mis",
+          "exp": 1663.9000244140625,
+          "obs": 1518,
+          "oe": 0.912339985370636,
+          "oeLower": 0.874750018119812,
+          "oeUpper": 0.9517999887466431,
+          "score": 1.5250999927520752,
+          "upperBin": null,
+          "upperBin6": null,
+          "upperRank": null
+        },
+        "lof": {
+          "constraintType": "lof",
+          "exp": 135.35000610351562,
+          "obs": 95,
+          "oe": 0.7018700242042542,
+          "oeLower": 0.594539999961853,
+          "oeUpper": 0.8323799967765808,
+          "score": 2.687000092444044e-22,
+          "upperBin": 4,
+          "upperBin6": 2,
+          "upperRank": 7816
+        }
+      },
+      "sm_tractability_positive": [
+        "Structure with Ligand",
+        "High-Quality Ligand",
+        "Druggable Family"
+      ],
+      "safety_liabilities": [],
+      "known_drugs_count": 0,
+      "known_drugs_sample": [],
+      "top_associated_diseases": [
+        [
+          "Bloom syndrome",
+          0.85
+        ],
+        [
+          "hereditary neoplastic syndrome",
+          0.576
+        ],
+        [
+          "cancer",
+          0.553
+        ],
+        [
+          "colorectal cancer",
+          0.513
+        ],
+        [
+          "leukemia",
+          0.465
+        ]
+      ]
+    },
+    "RECQL4": {
+      "ensembl_id": "ENSG00000160957",
+      "approved_name": "RecQ like helicase 4",
+      "genetic_constraint": {
+        "syn": {
+          "constraintType": "syn",
+          "exp": 678.8900146484375,
+          "obs": 996,
+          "oe": 1.4671000242233276,
+          "oeLower": 1.392899990081787,
+          "oeUpper": 1.5458999872207642,
+          "score": -7.261899948120117,
+          "upperBin": null,
+          "upperBin6": null,
+          "upperRank": null
+        },
+        "mis": {
+          "constraintType": "mis",
+          "exp": 1649.800048828125,
+          "obs": 2293,
+          "oe": 1.389799952507019,
+          "oeLower": 1.343000054359436,
+          "oeUpper": 1.4385000467300415,
+          "score": -6.7530999183654785,
+          "upperBin": null,
+          "upperBin6": null,
+          "upperRank": null
+        },
+        "lof": {
+          "constraintType": "lof",
+          "exp": 128.63999938964844,
+          "obs": 158,
+          "oe": 1.2281999588012695,
+          "oeLower": 1.079300045967102,
+          "oeUpper": 1.4014999866485596,
+          "score": 0,
+          "upperBin": 8,
+          "upperBin6": 5,
+          "upperRank": 15733
+        }
+      },
+      "sm_tractability_positive": [],
+      "safety_liabilities": [],
+      "known_drugs_count": 0,
+      "known_drugs_sample": [],
+      "top_associated_diseases": [
+        [
+          "Rothmund-Thomson syndrome type 2",
+          0.83
+        ],
+        [
+          "Baller-Gerold syndrome",
+          0.808
+        ],
+        [
+          "rapadilino syndrome",
+          0.762
+        ],
+        [
+          "Rothmund-Thomson syndrome",
+          0.706
+        ],
+        [
+          "osteosarcoma",
+          0.535
+        ]
+      ]
+    },
+    "RECQL5": {
+      "ensembl_id": "ENSG00000108469",
+      "approved_name": "RecQ like helicase 5",
+      "genetic_constraint": {
+        "syn": {
+          "constraintType": "syn",
+          "exp": 507.9100036621094,
+          "obs": 552,
+          "oe": 1.0867999792099,
+          "oeLower": 1.013700008392334,
+          "oeUpper": 1.1660000085830688,
+          "score": -1.167199969291687,
+          "upperBin": null,
+          "upperBin6": null,
+          "upperRank": null
+        },
+        "mis": {
+          "constraintType": "mis",
+          "exp": 1284.300048828125,
+          "obs": 1232,
+          "oe": 0.9592900276184082,
+          "oeLower": 0.9155399799346924,
+          "oeUpper": 1.0054999589920044,
+          "score": 0.6222699880599976,
+          "upperBin": null,
+          "upperBin6": null,
+          "upperRank": null
+        },
+        "lof": {
+          "constraintType": "lof",
+          "exp": 103.4000015258789,
+          "obs": 88,
+          "oe": 0.8510199785232544,
+          "oeLower": 0.7163199782371521,
+          "oeUpper": 1.0161000490188599,
+          "score": 1.2830000482445097e-25,
+          "upperBin": 5,
+          "upperBin6": 3,
+          "upperRank": 10900
+        }
+      },
+      "sm_tractability_positive": [
+        "Structure with Ligand"
+      ],
+      "safety_liabilities": [],
+      "known_drugs_count": 0,
+      "known_drugs_sample": [],
+      "top_associated_diseases": [
+        [
+          "myoepithelial tumor",
+          0.111
+        ],
+        [
+          "triple-negative breast carcinoma",
+          0.085
+        ],
+        [
+          "neoplasm",
+          0.083
+        ],
+        [
+          "gastric cancer",
+          0.08
+        ],
+        [
+          "breast cancer",
+          0.05
+        ]
+      ]
+    },
+    "RECQL": {
+      "ensembl_id": "ENSG00000004700",
+      "approved_name": "RecQ like helicase",
+      "genetic_constraint": {
+        "syn": {
+          "constraintType": "syn",
+          "exp": 254.38999938964844,
+          "obs": 248,
+          "oe": 0.9748799800872803,
+          "oeLower": 0.879069983959198,
+          "oeUpper": 1.0829999446868896,
+          "score": 0.2390100061893463,
+          "upperBin": null,
+          "upperBin6": null,
+          "upperRank": null
+        },
+        "mis": {
+          "constraintType": "mis",
+          "exp": 772.1300048828125,
+          "obs": 699,
+          "oe": 0.9052900075912476,
+          "oeLower": 0.8509699702262878,
+          "oeUpper": 0.963670015335083,
+          "score": 1.1224000453948975,
+          "upperBin": null,
+          "upperBin6": null,
+          "upperRank": null
+        },
+        "lof": {
+          "constraintType": "lof",
+          "exp": 75.8479995727539,
+          "obs": 73,
+          "oe": 0.9624500274658203,
+          "oeLower": 0.7968800067901611,
+          "oeUpper": 1.1693999767303467,
+          "score": 2.5485999449835267e-24,
+          "upperBin": 7,
+          "upperBin6": 4,
+          "upperRank": 13332
+        }
+      },
+      "sm_tractability_positive": [
+        "Structure with Ligand",
+        "Druggable Family"
+      ],
+      "safety_liabilities": [],
+      "known_drugs_count": 0,
+      "known_drugs_sample": [],
+      "top_associated_diseases": [
+        [
+          "RECON progeroid syndrome",
+          0.595
+        ],
+        [
+          "hereditary neoplastic syndrome",
+          0.505
+        ],
+        [
+          "obesity disorder",
+          0.404
+        ],
+        [
+          "myofibrillar myopathy 8",
+          0.334
+        ],
+        [
+          "hereditary breast ovarian cancer syndrome",
+          0.328
+        ]
+      ]
+    },
+    "MLH1": {
+      "ensembl_id": "ENSG00000076242",
+      "approved_name": "mutL homolog 1",
+      "genetic_constraint": {
+        "syn": {
+          "constraintType": "syn",
+          "exp": 325.9599914550781,
+          "obs": 335,
+          "oe": 1.0276999473571777,
+          "oeLower": 0.9400699734687805,
+          "oeUpper": 1.125,
+          "score": -0.2985999882221222,
+          "upperBin": null,
+          "upperBin6": null,
+          "upperRank": null
+        },
+        "mis": {
+          "constraintType": "mis",
+          "exp": 913.72998046875,
+          "obs": 865,
+          "oe": 0.9466699957847595,
+          "oeLower": 0.8954200148582458,
+          "oeUpper": 1.0013999938964844,
+          "score": 0.687529981136322,
+          "upperBin": null,
+          "upperBin6": null,
+          "upperRank": null
+        },
+        "lof": {
+          "constraintType": "lof",
+          "exp": 92.14199829101562,
+          "obs": 37,
+          "oe": 0.4015499949455261,
+          "oeLower": 0.30886998772621155,
+          "oeUpper": 0.5282599925994873,
+          "score": 0.482479989528656,
+          "upperBin": 2,
+          "upperBin6": 1,
+          "upperRank": 3684
+        }
+      },
+      "sm_tractability_positive": [
+        "Structure with Ligand",
+        "Med-Quality Pocket"
+      ],
+      "safety_liabilities": [],
+      "known_drugs_count": 0,
+      "known_drugs_sample": [],
+      "top_associated_diseases": [
+        [
+          "Lynch syndrome",
+          0.848
+        ],
+        [
+          "colorectal cancer",
+          0.82
+        ],
+        [
+          "mismatch repair cancer syndrome 1",
+          0.806
+        ],
+        [
+          "Muir-Torre syndrome",
+          0.758
+        ],
+        [
+          "colon carcinoma",
+          0.744
+        ]
+      ]
+    },
+    "MSH2": {
+      "ensembl_id": "ENSG00000095002",
+      "approved_name": "mutS homolog 2",
+      "genetic_constraint": {
+        "syn": {
+          "constraintType": "syn",
+          "exp": 383.5799865722656,
+          "obs": 443,
+          "oe": 1.1548999547958374,
+          "oeLower": 1.0686999559402466,
+          "oeUpper": 1.2493000030517578,
+          "score": -1.8102999925613403,
+          "upperBin": null,
+          "upperBin6": null,
+          "upperRank": null
+        },
+        "mis": {
+          "constraintType": "mis",
+          "exp": 1111.9000244140625,
+          "obs": 1449,
+          "oe": 1.3032000064849854,
+          "oeLower": 1.2482999563217163,
+          "oeUpper": 1.3609999418258667,
+          "score": -4.31220006942749,
+          "upperBin": null,
+          "upperBin6": null,
+          "upperRank": null
+        },
+        "lof": {
+          "constraintType": "lof",
+          "exp": 103.04000091552734,
+          "obs": 48,
+          "oe": 0.465829998254776,
+          "oeLower": 0.3695800006389618,
+          "oeUpper": 0.5925099849700928,
+          "score": 0.00029535999055951834,
+          "upperBin": 2,
+          "upperBin6": 1,
+          "upperRank": 4501
+        }
+      },
+      "sm_tractability_positive": [
+        "Structure with Ligand",
+        "High-Quality Pocket"
+      ],
+      "safety_liabilities": [],
+      "known_drugs_count": 0,
+      "known_drugs_sample": [],
+      "top_associated_diseases": [
+        [
+          "Lynch syndrome",
+          0.891
+        ],
+        [
+          "colorectal cancer",
+          0.776
+        ],
+        [
+          "mismatch repair cancer syndrome",
+          0.775
+        ],
+        [
+          "Muir-Torre syndrome",
+          0.752
+        ],
+        [
+          "mismatch repair cancer syndrome 1",
+          0.74
+        ]
+      ]
+    }
+  }
+}
