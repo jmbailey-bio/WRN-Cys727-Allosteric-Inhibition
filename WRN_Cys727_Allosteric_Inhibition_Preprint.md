@@ -5,6 +5,7 @@
 **ORCID:** [0009-0000-6433-5772](https://orcid.org/0009-0000-6433-5772)  
 **Correspondence:** jacob.michael.bailey@gmail.com  
 **Repository:** [https://github.com/jmbailey-bio/WRN-Cys727-Allosteric-Inhibition](https://github.com/jmbailey-bio/WRN-Cys727-Allosteric-Inhibition)  
+**Zenodo Archive DOI:** [10.5281/zenodo.24933701](https://doi.org/10.5281/zenodo.24933701)  
 **Date:** December 7, 2026  
 
 ---
@@ -254,7 +255,7 @@ This research received no external grant, institutional, or commercial funding a
 
 ## Data and Code Availability
 
-All portable Python scripts (pdb_wrn_allosteric_sasa.py, validate_wrn_analogs_rdkit.py, faers_msih_ici_safety_analysis.py, clinical_genetics_wrn_audit.py, make_wrn_figures.py, build_pdf.py), empirical CSV/JSON datasets (wrn_sasa_summary.csv, wrn_pocket_contacts.csv, wrn_clinvar_3d.csv, wrn_forensics_audit.json, wrn_benchmarks_rdkit.csv, wrn_analogs_rdkit.csv, wrn_rdkit_3d_audit.json, faers_msih_results.csv, faers_msih_label_audit.csv, faers_msih_audit.json, wrn_clinical_trials.csv, wrn_clinical_trials_summary.json, wrn_opentargets_constraint.csv, wrn_opentargets_summary.json), and 300-DPI figures are openly archived at [https://github.com/jmbailey-bio/WRN-Cys727-Allosteric-Inhibition](https://github.com/jmbailey-bio/WRN-Cys727-Allosteric-Inhibition).
+All portable Python scripts (pdb_wrn_allosteric_sasa.py, validate_wrn_analogs_rdkit.py, faers_msih_ici_safety_analysis.py, clinical_genetics_wrn_audit.py, make_wrn_figures.py, build_pdf.py), empirical CSV/JSON datasets (wrn_sasa_summary.csv, wrn_pocket_contacts.csv, wrn_clinvar_3d.csv, wrn_forensics_audit.json, wrn_benchmarks_rdkit.csv, wrn_analogs_rdkit.csv, wrn_rdkit_3d_audit.json, faers_msih_results.csv, faers_msih_label_audit.csv, faers_msih_audit.json, wrn_clinical_trials.csv, wrn_clinical_trials_summary.json, wrn_opentargets_constraint.csv, wrn_opentargets_summary.json), and 300-DPI figures are openly archived at [https://github.com/jmbailey-bio/WRN-Cys727-Allosteric-Inhibition](https://github.com/jmbailey-bio/WRN-Cys727-Allosteric-Inhibition) and permanently minted on Zenodo at DOI [10.5281/zenodo.24933701](https://doi.org/10.5281/zenodo.24933701).
 
 ---
 

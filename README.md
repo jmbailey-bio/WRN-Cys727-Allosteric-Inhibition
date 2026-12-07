@@ -1,9 +1,11 @@
 # Conformational Bifurcation of the WRN Helicase Cys727 Allosteric Switch
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24933701.svg)](https://doi.org/10.5281/zenodo.24933701)
 [![Verified Reproducible](https://github.com/jmbailey-bio/WRN-Cys727-Allosteric-Inhibition/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/WRN-Cys727-Allosteric-Inhibition/actions/workflows/verify.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 **Author:** Jacob M. Bailey · Independent Researcher · ORCID: [0009-0000-6433-5772](https://orcid.org/0009-0000-6433-5772)  
+**Zenodo Preprint DOI:** [10.5281/zenodo.24933701](https://doi.org/10.5281/zenodo.24933701)  
 **Preprint:** [WRN_Cys727_Allosteric_Inhibition_Preprint.pdf](WRN_Cys727_Allosteric_Inhibition_Preprint.pdf) · [Markdown Source](WRN_Cys727_Allosteric_Inhibition_Preprint.md)
 
 ## Overview
